@@ -8,6 +8,12 @@ interface Props {
 
 const { services, locationName } = Astro.props;
 const headingId = 'related-services-heading';
+// Títulos de serviço trazem o sufixo "em Curitiba"; fora da capital (e dos
+// bairros dela), o card mostra só o nome do serviço para não confundir quem
+// está numa página de outra cidade.
+const isCuritiba = locationName === 'Curitiba' || locationName.endsWith('Curitiba');
+const serviceLabel = (title: string) =>
+  isCuritiba ? title : title.replace(/\s+em Curitiba$/i, '');
 ---
 
 {
@@ -18,7 +24,7 @@ const headingId = 'related-services-heading';
         {services.map((service) => (
           <li>
             <a class="related-services__card" href={`/servicos/${service.data.slug}/`}>
-              <span class="related-services__title">{service.data.title}</span>
+              <span class="related-services__title">{serviceLabel(service.data.title)}</span>
               <span class="related-services__more">Ver serviço</span>
             </a>
           </li>
