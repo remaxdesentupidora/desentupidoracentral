@@ -5,6 +5,7 @@ interface ImportMetaEnv {
   readonly PUBLIC_GITHUB_REPO: string;
   readonly PUBLIC_GITHUB_BRANCH: string;
   readonly PUBLIC_DEPLOY_HOOK_URL: string;
+  readonly PUBLIC_GTM_ID?: string;
 }
 
 interface ImportMeta {

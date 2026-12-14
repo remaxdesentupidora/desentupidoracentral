@@ -56,7 +56,7 @@ const locations = await getCollection('locations');
 const current = locations.find((location) => location.data.slug === entry.data.slug) ?? entry;
 const firstHeroIndex = current.data.blocks.findIndex((block) => block.type === 'hero');
 const groupedBlocks = groupContentBlocks(current.data.blocks);
-const canonicalPath = `/locais/${current.data.slug}`;
+const canonicalPath = `/locais/${current.data.slug}/`;
 const settings = await getEntry('siteSettings', 'default');
 
 if (!settings) {
@@ -99,7 +99,7 @@ const breadcrumbItems =
   current.data.locationType === 'bairro' && parent
     ? [
         { name: 'Início', path: '/' },
-        { name: parent.data.title, path: `/locais/${parent.data.slug}` },
+        { name: parent.data.title, path: `/locais/${parent.data.slug}/` },
         { name: current.data.title, path: canonicalPath },
       ]
     : [

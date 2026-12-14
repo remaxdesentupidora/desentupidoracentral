@@ -2,7 +2,7 @@
 import type { ImageMetadata } from 'astro';
 import { Image } from 'astro:assets';
 import { getEntry } from 'astro:content';
-import { resolveCtaHref } from '../../lib/whatsapp';
+import { resolveCtaHref, whatsappMessageForPath } from '../../lib/whatsapp';
 
 interface Props {
   heading: string;
@@ -42,7 +42,11 @@ const isBackground = layout === 'background';
 const imageLoading = isCentered || isBackground || imagePriority ? 'eager' : 'lazy';
 const imageFetchPriority = isCentered || isBackground || imagePriority ? 'high' : 'auto';
 const settings = await getEntry('siteSettings', 'default');
-const ctaHref = resolveCtaHref(cta?.href, settings?.data.organization.whatsappNumber);
+const ctaHref = resolveCtaHref(
+  cta?.href,
+  settings?.data.organization.whatsappNumber,
+  whatsappMessageForPath(Astro.url.pathname),
+);
 
 function splitHighlights(text: string) {
   return text.split(/(\*\*[^*]+\*\*)/g).filter(Boolean).map((part) => {
@@ -77,7 +81,7 @@ function splitHighlights(text: string) {
         }
         {
           cta && (
-            <a class="hero__cta" href={ctaHref}>
+            <a class="hero__cta" href={ctaHref} data-cta-origem="hero">
               <svg
                 class="hero__cta-icon"
                 xmlns="http://www.w3.org/2000/svg"
@@ -170,7 +174,7 @@ function splitHighlights(text: string) {
         </div>
         {
           cta && (
-            <a class="hero__cta" href={ctaHref}>
+            <a class="hero__cta" href={ctaHref} data-cta-origem="hero">
               <svg
                 class="hero__cta-icon"
                 xmlns="http://www.w3.org/2000/svg"
@@ -214,7 +218,7 @@ function splitHighlights(text: string) {
         {subheading && <p class="hero__subheading">{subheading}</p>}
         {
           cta && (
-            <a class="hero__cta" href={ctaHref}>
+            <a class="hero__cta" href={ctaHref} data-cta-origem="hero">
               {cta.label}
             </a>
           )

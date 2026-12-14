@@ -1,4 +1,5 @@
 import type { CollectionEntry } from 'astro:content';
+import brandLogo from '../assets/uploads/servicos/logo.png';
 import { resolveSiteUrl, toAbsoluteUrl } from './site-url';
 
 type JsonLd = Record<string, unknown>;
@@ -29,13 +30,17 @@ export function buildLocalBusinessJsonLd(
     '@context': 'https://schema.org',
     '@type': 'LocalBusiness',
     name,
-    url: siteUrl,
+    url: `${siteUrl}/`,
   };
 
-  if (organization.logo) {
-    jsonLd.logo = organization.logo;
-    jsonLd.image = organization.logo;
-  }
+  // Enquanto o logo cadastrado for o placeholder "SE" (logo.svg), usa o
+  // logo real já exibido na navegação. Trocar pelo logo definitivo no CMS.
+  const logoUrl =
+    organization.logo && !organization.logo.includes('logo.svg')
+      ? organization.logo
+      : toAbsoluteUrl(brandLogo.src, siteUrl);
+  jsonLd.logo = logoUrl;
+  jsonLd.image = logoUrl;
 
   if (organization.sameAs?.length) {
     jsonLd.sameAs = organization.sameAs;
@@ -82,11 +87,11 @@ export function buildServiceJsonLd(
     name: service.data.title,
     serviceType: service.data.serviceType,
     description: service.data.metaDescription,
-    url: toAbsoluteUrl(`/servicos/${service.data.slug}`, base),
+    url: toAbsoluteUrl(`/servicos/${service.data.slug}/`, base),
     provider: {
       '@type': 'LocalBusiness',
       name: providerName,
-      url: base,
+      url: `${base}/`,
     },
   };
 }
@@ -116,7 +121,7 @@ export function buildBreadcrumbJsonLd(items: BreadcrumbItem[], siteUrl: string):
       '@type': 'ListItem',
       position: index + 1,
       name: item.name,
-      item: toAbsoluteUrl(item.path, base),
+      item: toAbsoluteUrl(item.path.endsWith('/') ? item.path : `${item.path}/`, base),
     })),
   };
 }

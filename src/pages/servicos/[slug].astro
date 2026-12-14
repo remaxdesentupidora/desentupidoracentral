@@ -39,7 +39,7 @@ interface Props {
 const { entry } = Astro.props;
 const firstHeroIndex = entry.data.blocks.findIndex((block) => block.type === 'hero');
 const groupedBlocks = groupContentBlocks(entry.data.blocks);
-const canonicalPath = `/servicos/${entry.data.slug}`;
+const canonicalPath = `/servicos/${entry.data.slug}/`;
 const settings = await getEntry('siteSettings', 'default');
 
 if (!settings) {

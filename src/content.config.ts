@@ -142,7 +142,7 @@ const articles = defineCollection({
       slug: z.string(),
       seoTitle,
       metaDescription,
-      ogImage: z.string(),
+      ogImage: z.string().optional(),
       excerpt: z.string(),
       featuredImage: z.object({
         src: image(),

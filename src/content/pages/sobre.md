@@ -1,7 +1,7 @@
 ---
 title: Sobre a Desentupidora Central
 slug: sobre
-seoTitle: Sobre a Desentupidora Central | Desentupidora em Curitiba
+seoTitle: Sobre nós — desentupidora em Curitiba
 metaDescription: Conheça a Desentupidora Central, empresa de desentupimento e limpeza em Curitiba e região metropolitana, com atendimento 24 horas.
 publishedDate: 2026-09-14
 blocks:

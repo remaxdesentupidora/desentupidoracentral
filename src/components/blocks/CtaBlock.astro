@@ -1,6 +1,6 @@
 ---
 import { getEntry } from 'astro:content';
-import { resolveCtaHref } from '../../lib/whatsapp';
+import { resolveCtaHref, whatsappMessageForPath } from '../../lib/whatsapp';
 
 interface Props {
   heading: string;
@@ -13,13 +13,17 @@ interface Props {
 const { heading, body, buttonLabel, buttonHref, headingLevel = 2 } = Astro.props;
 const HeadingTag = headingLevel === 1 ? 'h1' : 'h2';
 const settings = await getEntry('siteSettings', 'default');
-const resolvedHref = resolveCtaHref(buttonHref, settings?.data.organization.whatsappNumber);
+const resolvedHref = resolveCtaHref(
+  buttonHref,
+  settings?.data.organization.whatsappNumber,
+  whatsappMessageForPath(Astro.url.pathname),
+);
 ---
 
 <section class="cta">
   <HeadingTag>{heading}</HeadingTag>
   {body && <p>{body}</p>}
-  <a class="cta__button" href={resolvedHref}>{buttonLabel}</a>
+  <a class="cta__button" href={resolvedHref} data-cta-origem="cta-final">{buttonLabel}</a>
 </section>
 
 <style>

@@ -1,7 +1,7 @@
 ---
 import { getEntry } from 'astro:content';
 import { Image } from 'astro:assets';
-import { buildWhatsAppUrl } from '../lib/whatsapp';
+import { buildWhatsAppUrl, whatsappMessageForPath } from '../lib/whatsapp';
 import brandLogo from '../assets/uploads/servicos/logo.png';
 
 const settings = await getEntry('siteSettings', 'default');
@@ -13,7 +13,10 @@ const brandName =
   'Desentupidora Central';
 
 const whatsappHref =
-  buildWhatsAppUrl(settings?.data.organization.whatsappNumber) ?? '/whatsapp';
+  buildWhatsAppUrl(
+    settings?.data.organization.whatsappNumber,
+    whatsappMessageForPath(Astro.url.pathname),
+  ) ?? '/whatsapp';
 ---
 
 <header class="site-header">
@@ -37,6 +40,7 @@ const whatsappHref =
     <a
       class="site-topbar__cta"
       href={whatsappHref}
+      data-cta-origem="topbar"
       target="_blank"
       rel="noopener noreferrer"
     >
@@ -69,7 +73,7 @@ const whatsappHref =
     <a href="/sobre/">Sobre</a>
     <a href="/servicos/">Serviços</a>
     <a href="/locais/">Locais de Atendimento</a>
-    <a href="/blog">Blog</a>
+    <a href="/blog/">Blog</a>
   </nav>
 </header>
 

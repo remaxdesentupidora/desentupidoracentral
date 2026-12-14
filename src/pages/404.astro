@@ -1,0 +1,120 @@
+---
+import { getEntry } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SiteNav from '../components/SiteNav.astro';
+import { buildWhatsAppUrl } from '../lib/whatsapp';
+
+const settings = await getEntry('siteSettings', 'default');
+const organization = settings?.data.organization;
+const telephone = organization?.telephone?.trim() ?? '';
+const whatsappHref = buildWhatsAppUrl(
+  organization?.whatsappNumber,
+  'Olá, vim pelo site Desentupidora Central e gostaria de um atendimento.',
+);
+---
+
+<BaseLayout
+  title="Página não encontrada"
+  description="A página que você procura não existe ou foi movida. Fale com a Desentupidora Central pelo WhatsApp ou telefone."
+  canonicalPath="/404/"
+  noindex
+>
+  <SiteNav />
+  <main class="not-found">
+    <h1>Página não encontrada</h1>
+    <p>
+      A página que você procura não existe ou foi movida. Se você precisa de uma desentupidora em
+      Curitiba e região metropolitana, fale com a gente agora:
+    </p>
+    <div class="not-found__acoes">
+      {
+        whatsappHref ? (
+          <a
+            class="not-found__whatsapp"
+            href={whatsappHref}
+            data-cta-origem="404"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Chamar no WhatsApp
+          </a>
+        ) : null
+      }
+      {
+        telephone ? (
+          <a
+            class="not-found__telefone"
+            href={`tel:${telephone.replace(/\s/g, '')}`}
+            data-cta-origem="404"
+          >
+            Ligar {telephone}
+          </a>
+        ) : null
+      }
+    </div>
+    <p class="not-found__links">
+      Ou veja nossos <a href="/servicos/">serviços</a> e as{' '}
+      <a href="/locais/">áreas atendidas</a>.
+    </p>
+  </main>
+</BaseLayout>
+
+<style>
+  .not-found {
+    max-width: var(--page-max);
+    margin-inline: auto;
+    padding: var(--space-5) var(--space-4);
+  }
+
+  .not-found h1 {
+    font-family: var(--font-secondary);
+    color: var(--color-primary);
+    margin-bottom: var(--space-3);
+  }
+
+  .not-found p {
+    margin-bottom: var(--space-3);
+    line-height: 1.65;
+    color: var(--color-text);
+  }
+
+  .not-found__acoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+    margin-bottom: var(--space-4);
+  }
+
+  .not-found__whatsapp,
+  .not-found__telefone {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
+    padding: 0.7rem 1.25rem;
+    border-radius: var(--radius-sm);
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  .not-found__whatsapp {
+    background: var(--color-accent);
+    color: #fff;
+  }
+
+  .not-found__telefone {
+    color: var(--color-primary);
+    border: 1px solid color-mix(in srgb, var(--color-primary) 35%, transparent);
+  }
+
+  .not-found__whatsapp:hover,
+  .not-found__whatsapp:focus-visible,
+  .not-found__telefone:hover,
+  .not-found__telefone:focus-visible {
+    filter: brightness(1.06);
+  }
+
+  .not-found__links a {
+    color: var(--color-accent);
+    font-weight: 600;
+  }
+</style>

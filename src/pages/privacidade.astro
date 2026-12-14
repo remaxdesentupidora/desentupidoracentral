@@ -1,0 +1,123 @@
+---
+import { getEntry } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SiteNav from '../components/SiteNav.astro';
+import PageSplit from '../components/PageSplit.astro';
+import { buildBreadcrumbJsonLd } from '../lib/schema-org';
+import { resolveSiteUrl } from '../lib/site-url';
+
+// Rota estática própria (não entra na collection "pages"): o Astro prioriza
+// a rota estática sobre o [...slug], que só gera home e sobre.
+const settings = await getEntry('siteSettings', 'default');
+const organization = settings?.data.organization;
+const telephone = organization?.telephone?.trim() ?? '';
+const siteUrl = resolveSiteUrl(settings?.data.siteUrl);
+const jsonLd = [
+  buildBreadcrumbJsonLd(
+    [
+      { name: 'Início', path: '/' },
+      { name: 'Política de Privacidade', path: '/privacidade/' },
+    ],
+    siteUrl,
+  ),
+];
+---
+
+<BaseLayout
+  title="Política de Privacidade"
+  description="Como a Desentupidora Central trata dados pessoais neste site: cookies de análise só com consentimento e contato pelo WhatsApp ou telefone."
+  canonicalPath="/privacidade/"
+  jsonLd={jsonLd}
+>
+  <SiteNav />
+  <main class="privacidade">
+    <PageSplit>
+      <h1>Política de Privacidade</h1>
+      <p>
+        Esta página explica, de forma simples, quais dados pessoais são tratados quando você usa o
+        site da Desentupidora Central, conforme a Lei Geral de Proteção de Dados (LGPD — Lei nº
+        13.709/2018).
+      </p>
+
+      <h2>O que este site coleta</h2>
+      <p>
+        Este site não tem formulário de contato e não pede cadastro. Nenhum dado pessoal é
+        coletado diretamente pelas páginas.
+      </p>
+      <p>
+        Se a medição de audiência estiver ativada, usamos cookies de análise (Google Analytics,
+        por meio do Google Tag Manager) para entender quais páginas são visitadas e quantas
+        pessoas clicam para chamar no WhatsApp ou ligar. Esses cookies só são ativados depois que
+        você aceita no banner de consentimento. Se você recusar, nenhum cookie de análise é
+        gravado. Você pode mudar sua escolha a qualquer momento em “Preferências de cookies”, no
+        rodapé do site.
+      </p>
+
+      <h2>Contato pelo WhatsApp e telefone</h2>
+      <p>
+        Ao clicar para chamar no WhatsApp ou ligar, você compartilha voluntariamente seu número de
+        telefone e as informações que enviar na conversa (como nome, endereço do atendimento e
+        descrição do problema). Usamos esses dados apenas para responder, preparar o orçamento,
+        executar o serviço solicitado e manter o histórico do atendimento.
+      </p>
+
+      <h2>Compartilhamento</h2>
+      <p>
+        Não vendemos dados pessoais. Os dados de navegação coletados com o seu consentimento são
+        processados pelo Google (Google Analytics/Tag Manager) conforme as políticas do próprio
+        Google. As conversas de WhatsApp são processadas pela Meta, conforme os termos do
+        WhatsApp.
+      </p>
+
+      <h2>Seus direitos</h2>
+      <p>
+        Você pode pedir, a qualquer momento, acesso, correção ou exclusão dos seus dados pessoais,
+        bem como informações sobre o tratamento, nos termos dos artigos 18 e seguintes da LGPD.
+      </p>
+
+      <h2>Como falar com a gente</h2>
+      <p>
+        Para exercer seus direitos ou tirar dúvidas sobre esta política, fale com a Desentupidora
+        Central pelo telefone/WhatsApp{' '}
+        {
+          telephone ? (
+            <a href={`tel:${telephone.replace(/\s/g, '')}`} data-cta-origem="privacidade">
+              {telephone}
+            </a>
+          ) : null
+        }
+        .
+      </p>
+
+      <h2>Atualizações</h2>
+      <p>
+        Esta política pode ser atualizada para refletir mudanças no site ou na legislação. A versão
+        vigente é sempre a publicada nesta página.
+      </p>
+    </PageSplit>
+  </main>
+</BaseLayout>
+
+<style>
+  .privacidade h1,
+  .privacidade h2 {
+    font-family: var(--font-secondary);
+    color: var(--color-primary);
+    margin-bottom: var(--space-3);
+  }
+
+  .privacidade h2 {
+    margin-top: var(--space-5);
+  }
+
+  .privacidade p {
+    margin-bottom: var(--space-3);
+    line-height: 1.65;
+    color: var(--color-text);
+  }
+
+  .privacidade a {
+    color: var(--color-accent);
+    font-weight: 600;
+  }
+</style>

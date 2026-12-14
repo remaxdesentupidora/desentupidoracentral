@@ -1,6 +1,6 @@
 ---
 import { getEntry } from 'astro:content';
-import { buildWhatsAppUrl } from '../lib/whatsapp';
+import { buildWhatsAppUrl, whatsappMessageForPath } from '../lib/whatsapp';
 
 const settings = await getEntry('siteSettings', 'default');
 const organization = settings?.data.organization;
@@ -9,7 +9,7 @@ const telephone = organization?.telephone?.trim() ?? '';
 const telHref = telephone.replace(/\s/g, '');
 const whatsappHref = buildWhatsAppUrl(
   organization?.whatsappNumber,
-  `Olá, vim pelo site ${siteName} e gostaria de um atendimento.`,
+  whatsappMessageForPath(Astro.url.pathname),
 );
 const areaServed = organization?.areaServed?.slice(0, 6) ?? [];
 ---
@@ -26,7 +26,7 @@ const areaServed = organization?.areaServed?.slice(0, 6) ?? [];
 
   {
     telephone ? (
-      <a class="contact-aside__link" href={`tel:${telHref}`} aria-label={`Ligar para ${siteName} no telefone ${telephone}`}>
+      <a class="contact-aside__link" href={`tel:${telHref}`} data-cta-origem="aside" aria-label={`Ligar para ${siteName} no telefone ${telephone}`}>
         {telephone}
       </a>
     ) : null
@@ -37,6 +37,7 @@ const areaServed = organization?.areaServed?.slice(0, 6) ?? [];
       <a
         class="contact-aside__whatsapp"
         href={whatsappHref}
+        data-cta-origem="aside"
         target="_blank"
         rel="noopener noreferrer"
         aria-label={`Chamar ${siteName} no WhatsApp`}

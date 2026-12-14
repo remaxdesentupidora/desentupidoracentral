@@ -60,7 +60,7 @@ const breadcrumbJsonLd = {
       '@type': 'ListItem',
       position: 1,
       name: 'Início',
-      item: siteUrl,
+      item: `${siteUrl}/`,
     },
     {
       '@type': 'ListItem',
@@ -81,8 +81,8 @@ const breadcrumbJsonLd = {
 <BaseLayout
   title={entry.data.seoTitle}
   description={entry.data.metaDescription}
-  ogImage={entry.data.ogImage}
-  canonicalPath={`/blog/${entry.data.slug}`}
+  ogImage={entry.data.ogImage ?? entry.data.featuredImage.src.src}
+  canonicalPath={`/blog/${entry.data.slug}/`}
 >
   <SiteNav />
   <article class="article">
@@ -132,9 +132,7 @@ const breadcrumbJsonLd = {
             <ul class="article__tags">
               {entry.data.tags.map((tag) => (
                 <li>
-                  <a href="#" rel="tag">
-                    {tag}
-                  </a>
+                  <span class="article__tag">{tag}</span>
                 </li>
               ))}
             </ul>
