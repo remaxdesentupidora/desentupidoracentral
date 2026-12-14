@@ -22,7 +22,7 @@ const articles = (await getCollection('articles'))
       <div class="recent-articles__grid">
         {articles.map((article) => (
           <article class="recent-articles__card">
-            <a href={`/blog/${article.data.slug}`}>
+            <a href={`/blog/${article.data.slug}/`}>
               <figure class="recent-articles__cover">
                 <Image
                   src={article.data.featuredImage.src}

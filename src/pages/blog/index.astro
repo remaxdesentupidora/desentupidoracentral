@@ -9,7 +9,7 @@ const articles = (await getCollection('articles')).sort(
 );
 ---
 
-<BaseLayout title="Blog" description="Últimos artigos" canonicalPath="/blog">
+<BaseLayout title="Blog" description="Últimos artigos" canonicalPath="/blog/">
   <SiteNav />
   <main class="blog-index">
     <h1>Blog</h1>
@@ -20,7 +20,7 @@ const articles = (await getCollection('articles')).sort(
           {articles.map((article) => (
             <li>
               <article class="blog-card">
-                <a href={`/blog/${article.data.slug}`}>
+                <a href={`/blog/${article.data.slug}/`}>
                   <figure class="blog-card__cover">
                     <Image
                       src={article.data.featuredImage.src}

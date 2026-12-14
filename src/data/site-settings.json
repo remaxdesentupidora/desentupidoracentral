@@ -28,25 +28,13 @@
         600
       ]
     },
-    "socialLinks": [
-      {
-        "platform": "instagram",
-        "url": "https://www.instagram.com/exemplo"
-      },
-      {
-        "platform": "linkedin",
-        "url": "https://www.linkedin.com/company/exemplo"
-      }
-    ],
+    "socialLinks": [],
     "theme": "modern",
     "organization": {
       "name": "Desentupidora Central",
       "legalName": "Desentupidora Central",
       "logo": "https://desentupidoracentral.com.br/uploads/logo.svg",
-      "sameAs": [
-        "https://www.instagram.com/exemplo",
-        "https://www.linkedin.com/company/exemplo"
-      ],
+      "sameAs": [],
       "telephone": "+55 41 98811-9944",
       "whatsappNumber": "5541988119944",
       "areaServed": [

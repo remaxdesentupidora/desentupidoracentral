@@ -1,6 +1,8 @@
 ---
 import { getEntry } from 'astro:content';
 import Footer from '../components/Footer.astro';
+import AnalyticsConsent from '../components/AnalyticsConsent.astro';
+import brandLogo from '../assets/uploads/servicos/logo.png';
 import WhatsAppCta from '../components/WhatsAppCta.astro';
 import '@fontsource/inter/latin-400.css';
 import '@fontsource/inter/latin-600.css';
@@ -15,9 +17,10 @@ interface Props {
   ogImage?: string;
   canonicalPath: string;
   jsonLd?: Record<string, unknown>[];
+  noindex?: boolean;
 }
 
-const { title, description, ogImage, canonicalPath, jsonLd = [] } = Astro.props;
+const { title, description, ogImage, canonicalPath, jsonLd = [], noindex = false } = Astro.props;
 
 const settings = await getEntry('siteSettings', 'default');
 
@@ -41,8 +44,18 @@ function quoteFontFamily(family: string): string {
 }
 
 const documentTitle = `${title} | ${siteName}`;
-const canonicalUrl = toAbsoluteUrl(canonicalPath);
-const ogImageUrl = toAbsoluteUrl(ogImage ?? logo.path);
+// Canonical sempre com barra final, igual a links internos, sitemap e
+// destino dos redirects — nunca apontando para URL que redireciona.
+const normalizedCanonicalPath = canonicalPath.endsWith('/')
+  ? canonicalPath
+  : `${canonicalPath}/`;
+const canonicalUrl = toAbsoluteUrl(normalizedCanonicalPath);
+// Enquanto o logo cadastrado for o placeholder "SE" (logo.svg), usa o logo
+// real já exibido na navegação como favicon/OG/schema. Substituir pelo
+// logo definitivo (e OG 1200×630) quando o cliente enviar a arte.
+const isPlaceholderLogo = logo.path.includes('logo.svg');
+const faviconUrl = isPlaceholderLogo ? brandLogo.src : logo.path;
+const ogImageUrl = toAbsoluteUrl(ogImage ?? faviconUrl);
 const secondaryFamily = fonts.secondaryFamily ?? fonts.primaryFamily;
 
 const themeOverrides = `:root {
@@ -66,9 +79,10 @@ if (organization.legalName) {
   organizationJsonLd.legalName = organization.legalName;
 }
 
-if (organization.logo) {
-  organizationJsonLd.logo = organization.logo;
-}
+organizationJsonLd.logo =
+  organization.logo && !organization.logo.includes('logo.svg')
+    ? organization.logo
+    : toAbsoluteUrl(brandLogo.src);
 
 if (organization.sameAs?.length) {
   organizationJsonLd.sameAs = organization.sameAs;
@@ -82,8 +96,9 @@ if (organization.sameAs?.length) {
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{documentTitle}</title>
     <meta name="description" content={description} />
+    {noindex ? <meta name="robots" content="noindex, follow" /> : null}
     <link rel="canonical" href={canonicalUrl} />
-    <link rel="icon" href={logo.path} />
+    <link rel="icon" href={faviconUrl} />
     <link
       rel="preload"
       href={interLatin400}
@@ -92,6 +107,7 @@ if (organization.sameAs?.length) {
       crossorigin
     />
 
+    <meta property="og:locale" content="pt_BR" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:image" content={ogImageUrl} />
@@ -117,6 +133,7 @@ if (organization.sameAs?.length) {
   <body>
     <slot />
     <Footer />
+    <AnalyticsConsent />
     {
       whatsappNumber ? (
         <WhatsAppCta

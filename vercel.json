@@ -11,6 +11,36 @@
       "permanent": true
     },
     {
+      "source": "/blog/:slug",
+      "destination": "/blog/:slug/",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/locais",
+      "destination": "/locais/",
+      "permanent": true
+    },
+    {
+      "source": "/servicos",
+      "destination": "/servicos/",
+      "permanent": true
+    },
+    {
+      "source": "/sobre",
+      "destination": "/sobre/",
+      "permanent": true
+    },
+    {
+      "source": "/privacidade",
+      "destination": "/privacidade/",
+      "permanent": true
+    },
+    {
       "source": "/desentupidora-de-vaso-curitiba/",
       "destination": "/servicos/desentupimento-de-vaso-sanitario/",
       "permanent": true

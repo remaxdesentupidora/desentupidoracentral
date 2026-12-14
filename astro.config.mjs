@@ -21,15 +21,23 @@ export default defineConfig({
   // real em src/data/site-settings.json (campo siteUrl no admin).
   site: readSiteUrlFromSettings(),
   output: 'static',
+  // URL canônica sempre com barra final (destino dos redirects do vercel.json).
+  trailingSlash: 'always',
   integrations: [
     preact(),
     sitemap({
       filter: (page) => {
+        let pathname = page;
         try {
-          return !new URL(page).pathname.includes('/admin');
+          pathname = new URL(page).pathname;
         } catch {
-          return !page.includes('/admin');
+          // mantém a string original
         }
+        return (
+          !pathname.includes('/admin') &&
+          !pathname.startsWith('/removido') &&
+          !pathname.startsWith('/404')
+        );
       },
     }),
   ],

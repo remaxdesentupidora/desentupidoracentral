@@ -1,5 +1,6 @@
 ---
 import { getEntry } from 'astro:content';
+import { buildWhatsAppUrl, whatsappMessageForPath } from '../lib/whatsapp';
 
 const settings = await getEntry('siteSettings', 'default');
 
@@ -7,9 +8,11 @@ const siteName = settings?.data.siteName ?? '';
 const organization = settings?.data.organization;
 const organizationName = organization?.legalName ?? siteName;
 const telephone = organization?.telephone?.trim();
-const whatsappNumber = organization?.whatsappNumber?.replace(/\D/g, '') ?? '';
-const whatsappHref = whatsappNumber ? `https://wa.me/${whatsappNumber}` : null;
+const whatsappHref =
+  buildWhatsAppUrl(organization?.whatsappNumber, whatsappMessageForPath(Astro.url.pathname)) ??
+  null;
 const year = new Date().getFullYear();
+const gtmAtivo = /^GTM-[A-Z0-9]+$/i.test((import.meta.env.PUBLIC_GTM_ID ?? '').trim());
 ---
 
 <footer class="site-footer">
@@ -19,14 +22,14 @@ const year = new Date().getFullYear();
       {
         telephone ? (
           <p>
-            <a href={`tel:${telephone.replace(/\s/g, '')}`}>{telephone}</a>
+            <a href={`tel:${telephone.replace(/\s/g, '')}`} data-cta-origem="rodape">{telephone}</a>
           </p>
         ) : null
       }
       {
         whatsappHref ? (
           <p>
-            <a href={whatsappHref} target="_blank" rel="noopener noreferrer">
+            <a href={whatsappHref} data-cta-origem="rodape" target="_blank" rel="noopener noreferrer">
               WhatsApp
             </a>
           </p>
@@ -40,6 +43,16 @@ const year = new Date().getFullYear();
         <li><a href="/servicos/">Serviços</a></li>
         <li><a href="/locais/">Áreas atendidas</a></li>
         <li><a href="/blog/">Blog</a></li>
+        <li><a href="/privacidade/">Privacidade</a></li>
+        {
+          gtmAtivo ? (
+            <li>
+              <button type="button" class="site-footer__cookies" data-reabrir-consentimento>
+                Preferências de cookies
+              </button>
+            </li>
+          ) : null
+        }
       </ul>
     </nav>
   </div>
@@ -96,6 +109,21 @@ const year = new Date().getFullYear();
     gap: var(--space-1);
     list-style: none;
     padding: 0;
+  }
+
+  .site-footer__cookies {
+    padding: 0;
+    border: 0;
+    background: none;
+    font: inherit;
+    color: var(--color-primary);
+    cursor: pointer;
+  }
+
+  .site-footer__cookies:hover,
+  .site-footer__cookies:focus-visible {
+    color: var(--color-accent);
+    text-decoration: underline;
   }
 
   .site-footer__copy {
