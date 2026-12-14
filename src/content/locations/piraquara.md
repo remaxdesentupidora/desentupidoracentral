@@ -47,7 +47,7 @@ blocks:
       - question: Como é feito o atendimento?
         answer: A equipe avalia o problema no local e executa o serviço com máquinas e cabos adequados para cada caso.
       - question: Atendem condomínios e empresas em Piraquara?
-        answer: Sim, atendemos condomínios, comércios, galpões e empresas: ralo, pia, esgoto, vaso sanitário, caixa de gordura e hidrojateamento. Informe portaria e horário de acesso para programarmos o serviço.
+        answer: Sim, atendemos condomínios, comércios, galpões e empresas — ralo, pia, esgoto, vaso sanitário, caixa de gordura e hidrojateamento. Informe portaria e horário de acesso para programarmos o serviço.
       - question: Atendem chácaras e a área rural de Piraquara?
         answer: Sim, atendemos as localidades rurais, incluindo limpeza de fossa, comum em área de manancial. Informe a localidade e uma referência de estrada para combinarmos o deslocamento.
       - question: Como funciona a visita para orçamento?
