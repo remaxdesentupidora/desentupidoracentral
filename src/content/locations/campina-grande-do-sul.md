@@ -22,8 +22,8 @@ blocks:
     href: /whatsapp
   checklist:
   - Plantão 24 horas, todos os dias
-  - Visita e orçamento sem compromisso
-  - Garantia por escrito
+
+
 - type: text
   heading: 'Desentupidora em Campina Grande do Sul: três cidades numa só'
   body: 'Campina Grande do Sul tem três perfis bem diferentes — e cada um gera um tipo de chamado. O Jardim Paulista é o bairro mais populoso e o centro de comércio e serviços do município, com prédio, sobrado e loja: ali, o problema típico é coluna, caixa de gordura coletiva e pia de comércio. Ao longo da BR-116, o parque industrial e os galpões logísticos geram chamado de ralo de pátio, copa e vestiário. E nos condomínios fechados e nas chácaras — Timbu, Roseira, Taquari, entorno da Represa do Capivari — o tema volta a ser caixa de gordura de área gourmet, fossa e raiz na tubulação.
@@ -44,7 +44,7 @@ blocks:
   body: 'Campina Grande do Sul fica a cerca de 32 km de Curitiba. Para o Jardim Paulista e a área urbana, o deslocamento pela BR-116 sentido São Paulo fica na faixa de 30 a 45 minutos em condições normais. Para a sede, condomínios mais afastados e chácaras em direção à Represa do Capivari, o tempo aumenta conforme o trecho local — por isso pedimos bairro ou localidade e uma referência já no primeiro contato pelo WhatsApp.
 
 
-    O atendimento é 24 horas, a visita e o orçamento são sem compromisso e o serviço tem garantia por escrito. Em condomínio fechado, informe a portaria e a autorização de entrada. Também atendemos as vizinhas [Quatro Barras](/locais/quatro-barras/), [Piraquara](/locais/piraquara/), [Colombo](/locais/colombo/) e [Curitiba](/locais/curitiba/).'
+    O atendimento é 24 horas. Em condomínio fechado, informe a portaria e a autorização de entrada. Também atendemos as vizinhas [Quatro Barras](/locais/quatro-barras/), [Piraquara](/locais/piraquara/), [Colombo](/locais/colombo/) e [Curitiba](/locais/curitiba/).'
 - type: faq
   heading: Perguntas frequentes
   items:
@@ -56,8 +56,8 @@ blocks:
     answer: 'Depende do destino: Jardim Paulista e área urbana, de 30 a 45 minutos; sede, núcleos afastados e chácaras somam o trecho local. Informe o bairro no primeiro contato para recebermos a faixa realista para o seu endereço.'
   - question: Atendem galpão e indústria na BR-116?
     answer: 'Sim, atendemos comércio, galpões e indústrias no eixo da BR-116: ralo de pátio, caixa de gordura de copa, esgoto e hidrojateamento de rede interna.'
-  - question: A visita para orçamento tem custo?
-    answer: Não. A visita e o orçamento são sem compromisso, e o serviço executado tem garantia por escrito.
+  - question: Como funciona a visita para orçamento?
+    answer: Você chama no WhatsApp, informa o problema e o endereço, e a equipe combina o atendimento.
 - type: cta
   heading: Entupiu em Campina Grande do Sul?
   body: Chame no WhatsApp com o bairro ou localidade e o que está entupido. Atendimento 24 horas.

@@ -20,7 +20,7 @@ blocks:
   - type: text
     heading: Limpeza e desentupimento de fossa
     body: |
-      Se você está enfrentando problemas com entupimento de fossa, nossa equipe especializada está preparada para ajudar. Com conhecimento técnico e equipamentos adequados, realizamos a limpeza de forma segura e eficaz, garantindo o correto funcionamento do sistema. Todos os nossos serviços têm garantia por escrito.
+      Se você está enfrentando problemas com entupimento de fossa, nossa equipe especializada está preparada para ajudar. Com conhecimento técnico e equipamentos adequados, realizamos a limpeza de forma segura e eficaz, garantindo o correto funcionamento do sistema.
   - type: text
     heading: Como funciona a limpeza de fossa
     body: |
@@ -42,11 +42,11 @@ blocks:
       - question: Com que frequência a fossa precisa de limpeza?
         answer: Depende do volume de uso e do tipo de sistema; nossa equipe avalia o caso no local.
       - question: Atendem em qualquer orçamento?
-        answer: Sim, cobrimos qualquer orçamento e trabalhamos com preço justo para cada situação.
+        answer: Trabalhamos com preço justo para cada situação.
       - question: O atendimento é 24 horas?
         answer: Sim, atendemos 24 horas por dia, 7 dias por semana, incluindo emergências.
-      - question: Os serviços têm garantia?
-        answer: Sim. Todos os serviços da Desentupidora Central têm garantia por escrito.
+      - question: Como é feito o atendimento?
+        answer: A equipe avalia o problema no local e executa o serviço com máquinas e cabos adequados para cada caso.
       - question: Para onde vai o material removido da fossa?
         answer: É descartado de acordo com as normas ambientais aplicáveis a esse tipo de resíduo.
       - question: Fossa transbordando é uma emergência?

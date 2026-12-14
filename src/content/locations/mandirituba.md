@@ -22,8 +22,8 @@ blocks:
     href: /whatsapp
   checklist:
   - Atendimento na sede e na zona rural
-  - Visita e orçamento sem compromisso
-  - Garantia por escrito
+
+
 - type: text
   heading: 'Desentupidora em Mandirituba: cidade agrícola, chamado de fossa'
   body: 'Mandirituba é a Capital Paranaense da Camomila e um município de agricultura familiar — morango, mel, hortaliças e turismo rural — em que a maior parte do território é rural, com comunidades dispersas. Nesse perfil, boa parte dos imóveis depende de fossa séptica ou sumidouro, e o chamado mais comum é o que combina com a vida no campo: fossa cheia, caixa de gordura de pousada e pesque-pague, ralo externo com terra e areia, e tubulação longa entre a casa e a fossa.
@@ -58,8 +58,8 @@ blocks:
     answer: 'Depende do tamanho da fossa, do número de pessoas e do uso do imóvel. Se há retorno de esgoto, cheiro forte ou empoçamento sobre a fossa, não espere: é sinal de limpeza imediata. O artigo sobre intervalo de limpeza de fossa no nosso blog ajuda a estimar a periodicidade.'
   - question: Atendem emergência em Mandirituba?
     answer: Sim, o plantão é 24 horas. Em emergência com retorno de esgoto, informe a localização com o máximo de referência possível para a equipe sair com a rota montada.
-  - question: A visita para orçamento tem custo?
-    answer: Não. A visita e o orçamento são sem compromisso, e o serviço executado tem garantia por escrito.
+  - question: Como funciona a visita para orçamento?
+    answer: Você chama no WhatsApp, informa o problema e o endereço, e a equipe combina o atendimento.
 - type: cta
   heading: Fossa cheia em Mandirituba?
   body: Chame no WhatsApp com a comunidade e uma referência de estrada. Combinamos o melhor horário, sem promessa impossível.

@@ -36,7 +36,8 @@ export default defineConfig({
         return (
           !pathname.includes('/admin') &&
           !pathname.startsWith('/removido') &&
-          !pathname.startsWith('/404')
+          !pathname.startsWith('/404') &&
+          pathname !== '/locais/curitiba/'
         );
       },
     }),

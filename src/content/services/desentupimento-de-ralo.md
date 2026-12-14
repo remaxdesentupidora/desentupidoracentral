@@ -2,7 +2,7 @@
 title: Desentupimento de Ralo em Curitiba
 slug: desentupimento-de-ralo
 seoTitle: Desentupimento de Ralo em Curitiba 24h
-metaDescription: Desentupimento de ralo em Curitiba e região. Chegamos em até 30 minutos, cobrimos qualquer orçamento. Atendimento 24h.
+metaDescription: Desentupimento de ralo em Curitiba e região. Atendimento 24h em Curitiba e região metropolitana.
 serviceType: Desentupimento de Ralo
 excerpt: Conte com a Desentupidora Central para solucionar problemas de entupimento em ralos na região de Curitiba.
 relatedLocationSlugs:
@@ -12,7 +12,7 @@ publishedDate: 2026-09-14
 blocks:
   - type: hero
     heading: Desentupimento de Ralo em Curitiba
-    subheading: Chegamos em até 30 minutos. Cobrimos qualquer orçamento, atendimento 24 horas.
+    subheading: Atendimento 24 horas em Curitiba e região metropolitana.
     image: ../../assets/uploads/servicos/ralo.png
     alt: Desentupimento de ralo em Curitiba
     cta:
@@ -21,7 +21,7 @@ blocks:
   - type: text
     heading: Desentupimento de ralos em Curitiba
     body: |
-      Conte com a Desentupidora Central para solucionar problemas de entupimento em ralos na região de Curitiba. Nossa equipe está equipada para desobstruir ralos de forma rápida e eficiente, garantindo o escoamento correto da água em residências e estabelecimentos comerciais. Todos os nossos serviços têm garantia por escrito.
+      Conte com a Desentupidora Central para solucionar problemas de entupimento em ralos na região de Curitiba. Nossa equipe está equipada para desobstruir ralos de forma rápida e eficiente, garantindo o escoamento correto da água em residências e estabelecimentos comerciais.
 
       Trabalhamos com técnicas específicas para cada tipo de obstrução, evitando danos maiores à tubulação existente.
   - type: text
@@ -42,14 +42,14 @@ blocks:
   - type: faq
     heading: Perguntas frequentes
     items:
-      - question: Em quanto tempo vocês chegam?
-        answer: Nosso tempo médio de chegada em Curitiba é de até 30 minutos, dependendo da região.
+      - question: Como funciona o atendimento?
+        answer: Atendimento 24 horas em Curitiba e região metropolitana. A equipe avalia o problema no local e executa o serviço com máquinas e cabos adequados para cada caso.
       - question: Atendem em qualquer orçamento?
-        answer: Sim, cobrimos qualquer orçamento e trabalhamos com preço justo para cada situação.
+        answer: Trabalhamos com preço justo para cada situação.
       - question: O atendimento é 24 horas?
         answer: Sim, atendemos 24 horas por dia, 7 dias por semana, incluindo emergências.
-      - question: Os serviços têm garantia?
-        answer: Sim. Todos os serviços da Desentupidora Central têm garantia por escrito.
+      - question: Como é feito o atendimento?
+        answer: A equipe avalia o problema no local e executa o serviço com máquinas e cabos adequados para cada caso.
       - question: Produto químico de desentupir resolve o problema?
         answer: Em entupimentos simples pode ajudar, mas o uso repetido pode desgastar a tubulação com o tempo. Para entupimentos recorrentes, o ideal é uma avaliação profissional.
       - question: O ralo entupido pode indicar um problema maior na tubulação?
