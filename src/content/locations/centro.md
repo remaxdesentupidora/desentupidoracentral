@@ -22,8 +22,8 @@ blocks:
     href: /whatsapp
   checklist:
   - Plantão 24 horas, todos os dias
-  - Visita e orçamento sem compromisso
-  - Garantia por escrito
+
+
 - type: text
   heading: 'Desentupidora no Centro de Curitiba: o problema aqui é o prédio, não a distância'
   body: 'O Centro é o bairro mais antigo de Curitiba e mistura, na mesma quadra, prédio residencial antigo, sala comercial, loja no térreo, restaurante, bar e hotel. É esse uso misto que define o tipo de entupimento que aparece por aqui: coluna de esgoto antiga acumulando gordura e incrustação ao longo de décadas, caixa de gordura de cozinha comercial trabalhando no limite e ramal comum compartilhado entre a loja do térreo e os apartamentos de cima.
@@ -44,7 +44,7 @@ blocks:
   body: 'No Centro, o gargalo raramente é a distância: é portaria, vaga para carga e descarga, elevador e autorização do síndico. Por isso, no primeiro contato pelo WhatsApp, informe o nome do condomínio ou do comércio, o andar, se há zelador ou síndico presente e onde a equipe pode parar o veículo. Com isso, o atendimento começa sem perda de tempo na portaria.
 
 
-    A visita e o orçamento são sem compromisso e o serviço tem garantia por escrito. Se o problema for na coluna do prédio, explicamos o que foi encontrado para você repassar ao síndico ou à administradora — inclusive quando a solução é [hidrojateamento](/servicos/hidrojateamento/) para limpar a tubulação por dentro, e não só desobstruir o ponto do entupimento. Para entender os sinais de que o problema é da rede e não do apartamento, vale ler [sinais de problema na rede de esgoto](/blog/sinais-problema-rede-esgoto/) e [caixa de gordura em apartamento: é obrigatória?](/blog/caixa-de-gordura-apartamento-obrigatoria/).'
+    Se o problema for na coluna do prédio, explicamos o que foi encontrado para você repassar ao síndico ou à administradora — inclusive quando a solução é [hidrojateamento](/servicos/hidrojateamento/) para limpar a tubulação por dentro, e não só desobstruir o ponto do entupimento. Para entender os sinais de que o problema é da rede e não do apartamento, vale ler [sinais de problema na rede de esgoto](/blog/sinais-problema-rede-esgoto/) e [caixa de gordura em apartamento: é obrigatória?](/blog/caixa-de-gordura-apartamento-obrigatoria/).'
 - type: faq
   heading: Perguntas frequentes
   items:
@@ -55,9 +55,9 @@ blocks:
   - question: Atendem restaurante e bar no Largo da Ordem e na Rua XV?
     answer: Sim, atendemos cozinhas comerciais no Centro, incluindo limpeza de caixa de gordura e desentupimento de ralo e pia de cozinha. Informe o horário de pico da casa para programarmos o serviço com o menor impacto na operação.
   - question: Quanto tempo leva para chegar no Centro?
-    answer: O Centro é área de atendimento prioritário e a meta é chegada rápida, em até 30 minutos conforme o trânsito e o acesso ao prédio. Informe condomínio, andar e onde parar o veículo para não perder tempo na portaria.
-  - question: A visita para orçamento no Centro tem custo?
-    answer: Não. A visita e o orçamento são sem compromisso, e o serviço executado tem garantia por escrito.
+    answer: O Centro é área de atendimento prioritário e a meta é atender com agilidade, conforme o trânsito e o acesso ao prédio. Informe condomínio, andar e onde parar o veículo para não perder tempo na portaria.
+  - question: Como funciona a visita para orçamento?
+    answer: Você chama no WhatsApp, informa o problema e o endereço, e a equipe combina o atendimento.
 - type: cta
   heading: Entupiu no Centro de Curitiba?
   body: Chame no WhatsApp informando condomínio ou comércio, andar e o que está entupido. Atendimento 24 horas.

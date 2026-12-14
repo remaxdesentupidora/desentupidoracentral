@@ -22,8 +22,8 @@ blocks:
     href: /whatsapp
   checklist:
   - Plantão 24 horas, todos os dias
-  - Visita e orçamento sem compromisso
-  - Garantia por escrito
+
+
 - type: text
   heading: 'Desentupidora em Pinhais: perto de Curitiba, densa e ligada à rede'
   body: 'Pinhais é o menor município do Paraná em área e um dos mais densos do estado — e também o mais próximo do centro de Curitiba, a cerca de 9 km pela Rodovia Deputado João Leopoldo Jacomel (PR-415). Com quase todos os domicílios ligados à rede de esgoto, o problema típico aqui não é fossa: é entupimento interno. Pia lenta, ralo voltando água, vaso entupido, caixa de gordura de condomínio e de comércio, e coluna de prédio em bairro populoso.
@@ -44,7 +44,7 @@ blocks:
   body: 'A proximidade é real: são cerca de 9 km do centro de Curitiba até Pinhais, pela PR-415/Jacomel, pela Av. Prefeito Afonso Camargo ou pela Estrada da Graciosa para o lado do Alphaville. Em condições normais, o deslocamento fica na faixa de 20 a 35 minutos, variando com o trânsito nos acessos e com o bairro de destino.
 
 
-    O atendimento é 24 horas, a visita e o orçamento são sem compromisso e o serviço tem garantia por escrito. Em condomínio fechado, informe a portaria e a autorização de entrada já no primeiro contato. Também atendemos as vizinhas [Curitiba](/locais/curitiba/), [Colombo](/locais/colombo/), [Piraquara](/locais/piraquara/) e [São José dos Pinhais](/locais/sao-jose-dos-pinhais/).'
+    O atendimento é 24 horas. Em condomínio fechado, informe a portaria e a autorização de entrada já no primeiro contato. Também atendemos as vizinhas [Curitiba](/locais/curitiba/), [Colombo](/locais/colombo/), [Piraquara](/locais/piraquara/) e [São José dos Pinhais](/locais/sao-jose-dos-pinhais/).'
 - type: faq
   heading: Perguntas frequentes
   items:
@@ -56,8 +56,8 @@ blocks:
     answer: Sim, atendemos condomínios fechados, prédios e sobrados em todos os bairros, incluindo coluna de esgoto e caixa de gordura coletiva. Informe a portaria e, se houver retorno em mais de uma unidade, avise o síndico.
   - question: Atendem indústria e comércio em Pinhais?
     answer: 'Sim, atendemos comércio, galpões e indústrias: ralo, caixa de gordura de copa e restaurante, esgoto e hidrojateamento de rede interna.'
-  - question: A visita para orçamento em Pinhais tem custo?
-    answer: Não. A visita e o orçamento são sem compromisso, e o serviço executado tem garantia por escrito.
+  - question: Como funciona a visita para orçamento?
+    answer: Você chama no WhatsApp, informa o problema e o endereço, e a equipe combina o atendimento.
 - type: cta
   heading: Entupiu em Pinhais?
   body: Chame no WhatsApp com o bairro e o que está entupido. Atendimento 24 horas, a poucos minutos de Curitiba.

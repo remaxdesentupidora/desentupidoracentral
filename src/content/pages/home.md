@@ -2,13 +2,13 @@
 title: Desentupidora Central - Desentupidora em Curitiba 24h
 slug: home
 seoTitle: Desentupidora em Curitiba 24h
-metaDescription: Desentupidora em Curitiba e região metropolitana. Ralo, pia, esgoto, fossa, vaso sanitário e hidrojateamento. Chegamos em até 30 minutos.
+metaDescription: Desentupidora em Curitiba e região metropolitana. Ralo, pia, esgoto, fossa, vaso sanitário e hidrojateamento.
 publishedDate: 2026-09-14
 blocks:
   - type: hero
     layout: centered
     badge: Atendimento 24h, todos os dias
-    heading: Chegamos em até 30 minutos, cobrimos qualquer oferta!
+    heading: Atendimento 24 horas em Curitiba e região metropolitana
     checklist:
       - "Desentupidora **Curitiba** e Região"
       - "**Hidrojateamento** e outras tecnologias"
@@ -19,13 +19,13 @@ blocks:
       label: Solicite orçamento
       href: /whatsapp
   - type: featureBanner
-    heading: Cobrimos qualquer orçamento!
+    heading: Atendimento 24 horas!
     image: ../../assets/uploads/servicos/encanador.jpg
     imageAlt: Ilustração de encanador com chave inglesa e joinha positiva
     items:
-      - Visita sem compromisso
-      - Chegamos em até 30min
-      - Todos os serviços com garantia por escrito
+      - Visita para orçamento
+      - Atendimento em Curitiba e região metropolitana
+
       - Tecnologia de ponta
       - Pia, vaso, ralo, fossa, esgoto
   - type: text

@@ -4,7 +4,7 @@ slug: desentupimento-de-esgoto
 seoTitle: Desentupimento de Esgoto Curitiba 24h
 metaDescription: Desentupimento de esgoto em Curitiba. Técnicas avançadas e equipamentos modernos para resolver o problema com segurança. Atendimento 24h.
 serviceType: Desentupimento de Esgoto
-excerpt: Com anos de experiência, nossa equipe está preparada para lidar com os desafios do desentupimento de esgoto.
+excerpt: Nossa equipe está preparada para lidar com os desafios do desentupimento de esgoto.
 relatedLocationSlugs:
   - curitiba
 publishedDate: 2026-09-14
@@ -20,7 +20,7 @@ blocks:
   - type: text
     heading: Desentupimento de rede de esgoto
     body: |
-      Com anos de experiência, nossa equipe está preparada para lidar com os desafios do desentupimento de esgoto, utilizando técnicas avançadas e equipamentos modernos para resolver o problema de forma eficiente e segura. Todos os nossos serviços têm garantia por escrito.
+      Nossa equipe está preparada para lidar com os desafios do desentupimento de esgoto, utilizando técnicas avançadas e equipamentos modernos para resolver o problema de forma eficiente e segura.
   - type: text
     heading: Como funciona o desentupimento de esgoto
     body: |
@@ -43,14 +43,14 @@ blocks:
         answer: Sinais comuns incluem mau cheiro, retorno de água em ralos e demora no escoamento; nossa equipe faz o diagnóstico no local.
       - question: O atendimento é 24 horas?
         answer: Sim, atendemos 24 horas por dia, 7 dias por semana, incluindo emergências.
-      - question: Os serviços têm garantia?
-        answer: Sim. Todos os serviços da Desentupidora Central têm garantia por escrito.
+      - question: Como é feito o atendimento?
+        answer: A equipe avalia o problema no local e executa o serviço com máquinas e cabos adequados para cada caso.
       - question: Raiz de árvore pode entupir a rede de esgoto?
         answer: Sim, é uma causa comum em tubulações mais antigas ou próximas a árvores de grande porte. O hidrojateamento costuma resolver sem precisar escavar.
       - question: Preciso quebrar o quintal para desentupir o esgoto?
         answer: Na maioria dos casos não — o acesso é feito pelas caixas de inspeção já existentes. Escavação só é necessária em casos mais raros de dano estrutural na tubulação.
       - question: Atendem em qualquer orçamento?
-        answer: Sim, cobrimos qualquer orçamento e trabalhamos com preço justo para cada situação.
+        answer: Trabalhamos com preço justo para cada situação.
   - type: cta
     heading: Problema no esgoto?
     body: Fale com a gente pelo WhatsApp.

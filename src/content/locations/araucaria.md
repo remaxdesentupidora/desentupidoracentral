@@ -22,8 +22,8 @@ blocks:
     href: /whatsapp
   checklist:
   - Plantão 24 horas, todos os dias
-  - Visita e orçamento sem compromisso
-  - Garantia por escrito
+
+
 - type: text
   heading: Desentupidora em Araucária, cidade industrial com bairro denso
   body: 'Araucária é um dos maiores polos industriais do Paraná — a refinaria e o distrito industrial mudaram a economia da cidade a partir dos anos 1970 — mas, para quem mora aqui, o chamado do dia a dia é residencial: bairro populoso como Capela Velha, Iguaçu, Fazenda Velha, Campina da Barra, Tindiquera e Porto das Laranjeiras, com casa, sobrado, condomínio e comércio de rua. Some a isso os galpões e empresas do entorno logístico e uma zona rural extensa, com localidades como Guajuvira e Colônia Cristina, e você tem os três perfis de atendimento da cidade.
@@ -44,7 +44,7 @@ blocks:
   body: 'Araucária fica a cerca de 27 km do centro de Curitiba, com acesso principal pela BR-476, a Rodovia do Xisto, via Contorno Sul. Em condições normais, o deslocamento fica na faixa de 35 a 50 minutos, variando com o trânsito na rodovia, o bairro de destino e o horário — em troca de turno do polo industrial, o fluxo nos acessos aumenta.
 
 
-    O atendimento é 24 horas, a visita e o orçamento são sem compromisso e o serviço tem garantia por escrito. Para galpão e empresa, informe se há portaria, horário de acesso e onde a equipe pode trabalhar sem parar a operação. Também atendemos as vizinhas [Curitiba](/locais/curitiba/), [Contenda](/locais/contenda/) e [Fazenda Rio Grande](/locais/fazenda-rio-grande/).'
+    O atendimento é 24 horas. Para galpão e empresa, informe se há portaria, horário de acesso e onde a equipe pode trabalhar sem parar a operação. Também atendemos as vizinhas [Curitiba](/locais/curitiba/), [Contenda](/locais/contenda/) e [Fazenda Rio Grande](/locais/fazenda-rio-grande/).'
 - type: faq
   heading: Perguntas frequentes
   items:
@@ -56,11 +56,11 @@ blocks:
     answer: 'Sim, atendemos galpões e empresas: ralo de pátio, caixa de gordura de copa, esgoto, rede de vestiário e hidrojateamento de tubulação interna. Informe portaria e horário de acesso para programarmos sem parar a operação.'
   - question: Atendem a zona rural de Araucária, como Guajuvira?
     answer: Sim, atendemos as localidades rurais, incluindo limpeza de fossa. Informe a localidade e uma referência de estrada para combinarmos o deslocamento.
-  - question: A visita para orçamento em Araucária tem custo?
-    answer: Não. A visita e o orçamento são sem compromisso, e o serviço executado tem garantia por escrito.
+  - question: Como funciona a visita para orçamento?
+    answer: Você chama no WhatsApp, informa o problema e o endereço, e a equipe combina o atendimento.
 - type: cta
   heading: Entupiu em Araucária?
-  body: Chame no WhatsApp com o bairro e o que está entupido. Atendimento 24 horas, visita sem compromisso.
+  body: Chame no WhatsApp com o bairro e o que está entupido. Atendimento 24 horas.
   buttonLabel: Chamar no WhatsApp
   buttonHref: /whatsapp
 ---

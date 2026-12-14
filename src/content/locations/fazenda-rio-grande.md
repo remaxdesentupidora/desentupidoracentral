@@ -22,8 +22,8 @@ blocks:
     href: /whatsapp
   checklist:
   - Plantão 24 horas, todos os dias
-  - Visita e orçamento sem compromisso
-  - Garantia por escrito
+
+
 - type: text
   heading: Desentupidora em Fazenda Rio Grande, a cidade que mais cresce na região
   body: 'Fazenda Rio Grande foi o município que mais cresceu no Paraná entre 2010 e 2022 — a população quase dobrou e o número de domicílios mais que dobrou. Na prática, isso significa dois tipos de chamado convivendo na mesma cidade: condomínio e loteamento novo, com rede interna recente mas uso intenso de família jovem, e casa em bairro já consolidado, com tubulação envelhecendo e começando a dar sinal.
@@ -44,7 +44,7 @@ blocks:
   body: 'Fazenda Rio Grande fica a cerca de 30 km de Curitiba, com acesso direto pela BR-116 (Rodovia Régis Bittencourt). Em condições normais, o deslocamento fica na faixa de 35 a 50 minutos, variando com o horário de pico na rodovia e com o bairro de destino — a BR-116 corta a cidade, então informe no WhatsApp o bairro e uma referência (Av. Brasil, Av. Portugal, Av. Rio Amazonas ou as marginais) para a equipe montar a rota sem volta desnecessária.
 
 
-    O atendimento é 24 horas, a visita e o orçamento são sem compromisso e o serviço tem garantia por escrito. Também atendemos as cidades vizinhas no mesmo eixo da BR-116, como [Mandirituba](/locais/mandirituba/) e [Tijucas do Sul](/locais/tijucas-do-sul/), além de [Curitiba](/locais/curitiba/).'
+    O atendimento é 24 horas. Também atendemos as cidades vizinhas no mesmo eixo da BR-116, como [Mandirituba](/locais/mandirituba/) e [Tijucas do Sul](/locais/tijucas-do-sul/), além de [Curitiba](/locais/curitiba/).'
 - type: faq
   heading: Perguntas frequentes
   items:
@@ -56,11 +56,11 @@ blocks:
     answer: 'Sim, atendemos condomínios de casas e prédios, incluindo coluna de esgoto e caixa de gordura coletiva. Se mais de uma unidade tem retorno, avise o síndico: o serviço é na rede comum do condomínio.'
   - question: Atendem galpão, indústria e comércio na BR-116?
     answer: 'Sim, atendemos comércio e galpões ao longo da BR-116 e das avenidas Brasil e Portugal: ralo, caixa de gordura de copa e cozinha, esgoto e hidrojateamento de rede interna.'
-  - question: A visita para orçamento em Fazenda Rio Grande tem custo?
-    answer: Não. A visita e o orçamento são sem compromisso, e o serviço executado tem garantia por escrito.
+  - question: Como funciona a visita para orçamento?
+    answer: Você chama no WhatsApp, informa o problema e o endereço, e a equipe combina o atendimento.
 - type: cta
   heading: Entupiu em Fazenda Rio Grande?
-  body: Chame no WhatsApp com o bairro e uma referência. Atendimento 24 horas, visita sem compromisso.
+  body: Chame no WhatsApp com o bairro e uma referência. Atendimento 24 horas.
   buttonLabel: Chamar no WhatsApp
   buttonHref: /whatsapp
 ---

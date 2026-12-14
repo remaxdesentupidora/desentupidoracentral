@@ -28,11 +28,11 @@ blocks:
     heading: Perguntas frequentes
     items:
       - question: A Desentupidora Central atende na Barreirinha?
-        answer: Sim, atendemos a Barreirinha e toda a região, com chegada em até 30 minutos.
-      - question: A visita para orçamento tem custo?
-        answer: Não, a visita e o orçamento são gratuitos.
-      - question: O serviço na Barreirinha tem garantia?
-        answer: Sim, todo serviço realizado na Barreirinha tem garantia por escrito.
+        answer: Sim, atendemos a Barreirinha e toda a região.
+      - question: Como funciona a visita para orçamento?
+        answer: Você chama no WhatsApp, informa o problema e o endereço, e a equipe combina o atendimento.
+      - question: Como é feito o atendimento?
+        answer: A equipe avalia o problema no local e executa o desentupimento com máquinas e cabos adequados para cada caso.
       - question: Atendem fora do horário comercial na Barreirinha?
         answer: Sim, o atendimento na Barreirinha é 24 horas, todos os dias da semana.
 ---
