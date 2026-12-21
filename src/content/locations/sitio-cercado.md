@@ -2,7 +2,7 @@
 title: Desentupidora no Sítio Cercado - Curitiba
 slug: sitio-cercado
 seoTitle: Desentupidora no Sítio Cercado Curitiba 24h
-metaDescription: Desentupidora no Sítio Cercado, Curitiba: ralo, pia, esgoto, vaso sanitário e caixa de gordura. Atendimento 24h, todos os dias.
+metaDescription: 'Desentupidora no Sítio Cercado, Curitiba: ralo, pia, esgoto, vaso sanitário e caixa de gordura. Atendimento 24h, todos os dias.'
 locationType: bairro
 parentLocationSlug: curitiba
 regional: Bairro Novo
@@ -59,7 +59,7 @@ blocks:
         answer: Pelo WhatsApp, informando o endereço, o ponto entupido e desde quando o problema começou.
   - type: cta
     heading: Entupiu no Sítio Cercado?
-    body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.
+    body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.'
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
 ---

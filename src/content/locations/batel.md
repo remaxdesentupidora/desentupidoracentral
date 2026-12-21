@@ -2,7 +2,7 @@
 title: Desentupidora no Batel - Curitiba
 slug: batel
 seoTitle: Desentupidora no Batel Curitiba 24h
-metaDescription: Desentupidora no Batel, Curitiba: ralo, pia, esgoto, vaso sanitário, coluna de prédio e caixa de gordura de restaurantes. Atendimento 24h, todos os dias.
+metaDescription: 'Desentupidora no Batel, Curitiba: ralo, pia, esgoto, vaso sanitário, coluna de prédio e caixa de gordura de restaurantes. Atendimento 24h, todos os dias.'
 locationType: bairro
 parentLocationSlug: curitiba
 regional: Matriz
@@ -52,14 +52,14 @@ blocks:
       - question: A caixa de gordura do meu restaurante vive entupindo. O que fazer?
         answer: Além do desentupimento do ponto, a caixa precisa de limpeza periódica proporcional ao volume de gordura da cozinha. A equipe limpa a caixa e o ramal e orienta sobre a frequência adequada para o seu movimento.
       - question: Atendem prédios residenciais no Batel?
-        answer: Sim, apartamentos e áreas comuns: coluna de esgoto, ramais de banheiro e cozinha e caixa de gordura coletiva. Quando o problema é na rede comum, o síndico participa da decisão do serviço.
+        answer: Sim — apartamentos e áreas comuns, incluindo coluna de esgoto, ramais de banheiro e cozinha e caixa de gordura coletiva. Quando o problema é na rede comum, o síndico participa da decisão do serviço.
       - question: O atendimento de madrugada tem o mesmo procedimento?
         answer: Sim. O plantão funciona 24 horas, todos os dias. Você chama no WhatsApp, informa o endereço no Batel e o que está entupido, e a equipe combina o atendimento.
       - question: Como peço o atendimento no Batel?
         answer: Pelo WhatsApp, informando endereço, ponto entupido e, se for comércio, o horário em que o local pode receber a equipe.
   - type: cta
     heading: Entupiu no Batel?
-    body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.
+    body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.'
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
 ---

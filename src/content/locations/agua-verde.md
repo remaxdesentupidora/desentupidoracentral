@@ -2,7 +2,7 @@
 title: Desentupidora na Água Verde - Curitiba
 slug: agua-verde
 seoTitle: Desentupidora na Água Verde Curitiba 24h
-metaDescription: Desentupidora na Água Verde, Curitiba: ralo, pia, esgoto, vaso sanitário, coluna de prédio e caixa de gordura. Atendimento 24h, todos os dias.
+metaDescription: 'Desentupidora na Água Verde, Curitiba: ralo, pia, esgoto, vaso sanitário, coluna de prédio e caixa de gordura. Atendimento 24h, todos os dias.'
 locationType: bairro
 parentLocationSlug: curitiba
 regional: "Fazendinha/Portão"
@@ -59,7 +59,7 @@ blocks:
         answer: Chame no WhatsApp, diga o endereço, o ponto entupido e desde quando o problema começou. A equipe combina o atendimento com você.
   - type: cta
     heading: Entupiu na Água Verde?
-    body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.
+    body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.'
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
 ---

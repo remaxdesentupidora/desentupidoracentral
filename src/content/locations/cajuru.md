@@ -2,7 +2,7 @@
 title: Desentupidora no Cajuru - Curitiba
 slug: cajuru
 seoTitle: Desentupidora no Cajuru Curitiba 24h
-metaDescription: Desentupidora no Cajuru, Curitiba: ralo, pia, esgoto, vaso sanitário, coluna de prédio e caixa de gordura. Atendimento 24h, todos os dias.
+metaDescription: 'Desentupidora no Cajuru, Curitiba: ralo, pia, esgoto, vaso sanitário, coluna de prédio e caixa de gordura. Atendimento 24h, todos os dias.'
 locationType: bairro
 parentLocationSlug: curitiba
 regional: Cajuru
@@ -54,12 +54,12 @@ blocks:
       - question: Atendem prédios e conjuntos no Cajuru?
         answer: Sim. Atendemos apartamentos, conjuntos e áreas comuns, incluindo coluna de esgoto e caixa de gordura coletiva. Quando o serviço é na rede comum, o síndico participa da decisão.
       - question: Em dia de chuva a água volta pelo ralo do quintal. É esgoto?
-        answer: Depende: água limpa e só durante a chuva costuma ser drenagem sobrecarregada; água com cheiro e resíduo indica retorno da rede de esgoto. A equipe identifica a origem no local.
+        answer: Depende — se a água é limpa e só aparece durante a chuva, costuma ser drenagem sobrecarregada; água com cheiro e resíduo indica retorno da rede de esgoto. A equipe identifica a origem no local.
       - question: Como peço o atendimento no Cajuru?
         answer: Pelo WhatsApp, informando o endereço, o ponto entupido e desde quando o problema começou. Foto ou vídeo curto ajuda na avaliação inicial.
   - type: cta
     heading: Entupiu no Cajuru?
-    body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.
+    body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.'
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
 ---

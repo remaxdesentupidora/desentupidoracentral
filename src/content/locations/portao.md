@@ -2,7 +2,7 @@
 title: Desentupidora no Portão - Curitiba
 slug: portao
 seoTitle: Desentupidora no Portão Curitiba 24h
-metaDescription: Desentupidora no Portão, Curitiba: ralo, pia, esgoto, vaso sanitário, coluna de prédio e caixa de gordura. Atendimento 24h, todos os dias.
+metaDescription: 'Desentupidora no Portão, Curitiba: ralo, pia, esgoto, vaso sanitário, coluna de prédio e caixa de gordura. Atendimento 24h, todos os dias.'
 locationType: bairro
 parentLocationSlug: curitiba
 regional: "Fazendinha/Portão"
@@ -59,7 +59,7 @@ blocks:
         answer: Pelo WhatsApp, informando o endereço, o ponto entupido e se o imóvel é casa, apartamento ou comércio.
   - type: cta
     heading: Entupiu no Portão?
-    body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.
+    body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.'
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
 ---
