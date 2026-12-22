@@ -51,6 +51,15 @@ blocks:
         answer: É descartado de acordo com as normas ambientais aplicáveis a esse tipo de resíduo.
       - question: Fossa transbordando é uma emergência?
         answer: Sim, principalmente se houver risco de contaminação da área ao redor. Recomendamos acionar o serviço assim que perceber o problema.
+    - type: gallery
+    heading: Serviços reais
+    images:
+      - src: ../../assets/uploads/galeria/tecnico-vala-vista-ampla.jpg
+        alt: "Técnico trabalhando dentro de vala de esgoto"
+      - src: ../../assets/uploads/galeria/tecnico-vala-visto-cima.jpg
+        alt: "Técnico em escavação de vala visto de cima"
+      - src: ../../assets/uploads/galeria/escavacao-gramado.jpg
+        alt: "Escavação em gramado para acesso à rede de esgoto"
   - type: cta
     heading: Precisa de limpa fossa?
     body: Fale com a gente pelo WhatsApp.
