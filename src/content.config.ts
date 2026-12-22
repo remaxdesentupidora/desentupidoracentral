@@ -58,7 +58,7 @@ const featureBannerBlock = (image: ImageFunction) =>
 
 const galleryBlock = (image: ImageFunction) =>
   z.object({
-    type: z.literal('gallery'),
+    type: z.literal('gallery'), heading: z.string().optional(),
     images: z.array(
       z.object({
         src: image(),
