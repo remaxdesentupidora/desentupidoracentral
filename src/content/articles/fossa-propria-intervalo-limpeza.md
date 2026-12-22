@@ -13,7 +13,7 @@ tags:
   - fossa
   - manutenção preventiva
 relatedServiceSlug: limpa-fossa
-publishedDate: 2026-09-14
+publishedDate: 2026-11-17
 ---
 
 Não existe um intervalo fixo que sirva pra toda fossa — o tempo entre limpezas depende do número de pessoas na casa, do volume de uso diário e do tamanho do reservatório. Por isso, sinais práticos costumam ser um guia melhor que um calendário fixo.
