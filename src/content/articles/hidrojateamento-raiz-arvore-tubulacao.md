@@ -13,7 +13,7 @@ tags:
   - hidrojateamento
   - manutenção preventiva
 relatedServiceSlug: hidrojateamento
-publishedDate: 2026-09-14
+publishedDate: 2026-11-03
 ---
 
 Raiz de árvore em busca de umidade consegue invadir tubulações antigas ou com pequenas rachaduras, especialmente redes de esgoto e pluviais. É um dos entupimentos mais difíceis de resolver com métodos simples.
