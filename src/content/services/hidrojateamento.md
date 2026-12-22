@@ -53,7 +53,7 @@ blocks:
         answer: Na maioria dos casos não. O acesso costuma ser feito por caixas de inspeção, ralos ou pontos já existentes na tubulação.
       - question: Qual a diferença entre hidrojateamento e desentupimento convencional?
         answer: O desentupimento convencional remove a obstrução pontual, geralmente com vareta ou sonda. O hidrojateamento limpa as paredes internas da tubulação em toda a extensão tratada, usando água em alta pressão.
-    - type: gallery
+  - type: gallery
     heading: Serviços reais
     images:
       - src: ../../assets/uploads/galeria/vala-tubo-pvc-muro.jpg
