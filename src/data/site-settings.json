@@ -8,10 +8,10 @@
       "alt": "Desentupidora Central"
     },
     "colors": {
-      "primary": "#d92d20",
+      "primary": "#0057FF",
       "secondary": "#4B5563",
-      "accent": "#1fa855",
-      "background": "#FFFFFF",
+      "accent": "#00C853",
+      "background": "#F4F8FF",
       "text": "#111827"
     },
     "fonts": {

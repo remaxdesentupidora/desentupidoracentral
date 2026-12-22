@@ -1,20 +1,21 @@
 :root {
-  --color-primary: #d92d20;
+  --color-primary: #0057FF;
   --color-secondary: #4b5563;
-  --color-accent: #1fa855;
-  --color-highlight: #f5b301;
-  --color-background: #ffffff;
+  --color-accent: #00C853;
+  --color-highlight: #FFC400;
+  --color-hover: #FF7A00;
+  --color-primary-dark: #003EB5;
+  --color-accent-dark: #009624;
+  --color-background: #F4F8FF;
   --color-text: #111827;
   --font-primary: 'Inter', system-ui, sans-serif;
   --font-secondary: 'Source Serif 4', Georgia, serif;
-
   --space-1: 0.5rem;
   --space-2: 1rem;
   --space-3: 1.5rem;
   --space-4: 2rem;
   --space-5: 2.5rem;
   --space-6: 3rem;
-
   --page-max: 72rem;
   --radius-sm: 0.375rem;
   --radius-md: 0.5rem;
@@ -67,12 +68,16 @@ body {
 .prose h2 {
   margin-top: var(--space-6);
   margin-bottom: var(--space-3);
+  color: var(--color-primary);
+  border-bottom: 4px solid var(--color-highlight);
+  padding-bottom: 0.35rem;
 }
 
 .prose h3,
 .prose h4 {
   margin-top: var(--space-4);
   margin-bottom: var(--space-2);
+  color: var(--color-primary);
 }
 
 .prose p {
@@ -108,4 +113,69 @@ body {
 
 .prose > :first-child {
   margin-top: 0;
+}
+
+/* Visual cores vivas: hover laranja e botões em destaque. */
+a:hover {
+  color: var(--color-hover);
+}
+
+.btn-primary:hover,
+.btn-accent:hover {
+  background-color: var(--color-hover);
+  border-color: var(--color-hover);
+}
+
+/* Visual cores vivas: cabecalho e rodape em azul vivo com texto branco. */
+.site-nav {
+  background: #0057FF !important;
+}
+
+.site-nav a {
+  color: #ffffff !important;
+}
+
+.site-nav a:hover,
+.site-nav a:focus-visible {
+  color: #FFC400 !important;
+}
+
+.site-nav__toggle {
+  color: #ffffff !important;
+}
+
+.site-nav--open .site-nav__links {
+  background: #0057FF !important;
+}
+
+.site-footer {
+  background: #0057FF !important;
+  border-top: 4px solid #FFC400 !important;
+  color: #ffffff !important;
+}
+
+.site-footer h2,
+.site-footer a,
+.site-footer__cookies {
+  color: #ffffff !important;
+}
+
+.site-footer a:hover,
+.site-footer a:focus-visible,
+.site-footer__cookies:hover {
+  color: #FFC400 !important;
+}
+
+.site-footer__copy {
+  color: rgba(255, 255, 255, 0.85) !important;
+  border-top-color: rgba(255, 255, 255, 0.25) !important;
+}
+
+/* Botoes de ligar e WhatsApp em verde vivo. */
+.hero__phone,
+.hero__whatsapp,
+.site-topbar__cta--whatsapp {
+  background: #00C853 !important;
+  color: #ffffff !important;
+  border-color: #00C853 !important;
 }
