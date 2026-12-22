@@ -45,4 +45,34 @@ blocks:
     body: Fale com a gente pelo WhatsApp e receba atendimento rápido.
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
+  - type: gallery
+    heading: Serviços reais
+    images:
+      - src: ../../assets/uploads/galeria/tecnico-escavacao-vala-esgoto.jpg
+        alt: Técnico da Desentupidora Central trabalhando em escavação de vala de esgoto
+      - src: ../../assets/uploads/galeria/desentupimento-maquina-ralo.jpg
+        alt: Desentupimento de ralo com máquina elétrica realizado pela Desentupidora Central
+      - src: ../../assets/uploads/galeria/succao-bueiro-mangueira.jpg
+        alt: Sucção de esgoto em bueiro com mangueira de alta pressão
+      - src: ../../assets/uploads/galeria/caixa-de-gordura-aberta.jpg
+        alt: Caixa de gordura aberta durante limpeza de esgoto
+      - src: ../../assets/uploads/galeria/esgotamento-area-alagada.jpg
+        alt: Esgotamento de área alagada com mangueira de sucção
+      - src: ../../assets/uploads/galeria/abertura-canal-parede.jpg
+        alt: Técnico abrindo canal em parede para passagem de tubulação de esgoto
+      - src: ../../assets/uploads/galeria/vala-tubulacao-pvc.jpg
+        alt: Vala de esgoto com tubulação de PVC instalada
+      - src: ../../assets/uploads/galeria/fossa-sumidouro-instalado.jpg
+        alt: Instalação de fossa e sumidouro com tampas de concreto
+      - src: ../../assets/uploads/galeria/caixa-inspecao-calcamento.jpg
+        alt: Caixa de inspeção de esgoto aberta em calçamento
+      - src: ../../assets/uploads/galeria/sumidouro-aneis-concreto.jpg
+        alt: Escavação profunda com anéis de concreto de sumidouro
+      - src: ../../assets/uploads/galeria/tecnico-cavando-vala.jpg
+        alt: Técnico cavando vala para rede de esgoto
+      - src: ../../assets/uploads/galeria/sumidouro-sob-deck.jpg
+        alt: Sumidouro aberto sob deck de madeira durante manutenção
+      - src: ../../assets/uploads/galeria/caminhao-limpa-fossa.jpg
+        alt: Caminhão de limpa fossa e desentupimento da Desentupidora Central
+
 ---
