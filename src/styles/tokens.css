@@ -111,3 +111,56 @@ img {
   background-color: var(--color-hover);
   border-color: var(--color-hover);
 }
+/* Visual cores vivas: cabecalho e rodape em azul vivo com texto branco. */
+.site-nav {
+  background: #0057FF !important;
+}
+
+.site-nav a {
+  color: #ffffff !important;
+}
+
+.site-nav a:hover,
+.site-nav a:focus-visible {
+  color: #FFC400 !important;
+}
+
+.site-nav__toggle {
+  color: #ffffff !important;
+}
+
+.site-nav--open .site-nav__links {
+  background: #0057FF !important;
+}
+
+.site-footer {
+  background: #0057FF !important;
+  border-top: 4px solid #FFC400 !important;
+  color: #ffffff !important;
+}
+
+.site-footer h2,
+.site-footer a,
+.site-footer__cookies {
+  color: #ffffff !important;
+}
+
+.site-footer a:hover,
+.site-footer a:focus-visible,
+.site-footer__cookies:hover {
+  color: #FFC400 !important;
+}
+
+.site-footer__copy {
+  color: rgba(255, 255, 255, 0.85) !important;
+  border-top-color: rgba(255, 255, 255, 0.25) !important;
+}
+
+/* Botoes de ligar e WhatsApp grandes e em verde vivo. */
+.hero__phone,
+.hero__whatsapp,
+.site-topbar__cta--whatsapp {
+  background: #00C853 !important;
+  color: #ffffff !important;
+  border-color: #00C853 !important;
+}
