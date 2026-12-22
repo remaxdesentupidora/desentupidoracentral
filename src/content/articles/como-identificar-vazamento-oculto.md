@@ -12,7 +12,7 @@ author: Equipe Desentupidora Central
 tags:
   - vazamento
   - manutenção preventiva
-publishedDate: 2026-09-14
+publishedDate: 2026-12-01
 ---
 
 Um vazamento oculto — aquele que acontece dentro de paredes, sob o piso ou em trechos enterrados da tubulação — costuma passar despercebido por semanas ou meses, porque não deixa poça visível. O primeiro sinal, na maioria dos casos, é justamente indireto: a conta de água.
