@@ -55,11 +55,11 @@ blocks:
         heading: Serviços reais
         images:
           - src: ../../assets/uploads/galeria/caixa-esgoto-agua-turva.jpg
-alt: "Caixa de esgoto aberta com água turva durante serviço da Desentupidora Central"
+        alt: "Caixa de esgoto aberta com água turva durante serviço da Desentupidora Central"
           - src: ../../assets/uploads/galeria/vala-caixa-valvula.jpg
-            alt: "Vala de esgoto exposta com caixa e válvula durante manutenção"
+                alt: "Vala de esgoto exposta com caixa e válvula durante manutenção"
           - src: ../../assets/uploads/galeria/tecnico-cavando-chapeu.jpg
-            alt: "Técnico cavando vala para rede de esgoto"
+                alt: "Técnico cavando vala para rede de esgoto"
       - type: cta
     heading: Problema no esgoto?
     body: Fale com a gente pelo WhatsApp.
