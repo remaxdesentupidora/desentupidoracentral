@@ -13,7 +13,7 @@ tags:
   - caixa de gordura
   - manutenção preventiva
 relatedServiceSlug: limpeza-de-caixa-de-gordura
-publishedDate: 2026-09-14
+publishedDate: 2026-12-15
 ---
 
 Em apartamentos, a caixa de gordura geralmente não fica dentro da própria unidade — ela costuma ser coletiva, atendendo um grupo de apartamentos ou o prédio inteiro, e fica sob responsabilidade do condomínio.
