@@ -62,4 +62,13 @@ blocks:
     body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.'
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
+  - type: gallery
+    heading: Serviços reais
+    images:
+      - src: ../../assets/uploads/galeria/tecnico-escavacao-vala-esgoto.jpg
+        alt: Técnico em escavação de vala de esgoto em Água Verde, Curitiba
+      - src: ../../assets/uploads/galeria/desentupimento-maquina-ralo.jpg
+        alt: Máquina de desentupimento em serviço de esgoto em Água Verde, Curitiba
+      - src: ../../assets/uploads/galeria/vala-tubulacao-pvc.jpg
+        alt: Vala com tubulação de esgoto em Água Verde, Curitiba
 ---

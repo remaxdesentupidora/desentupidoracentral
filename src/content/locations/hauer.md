@@ -62,4 +62,13 @@ blocks:
     body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
+  - type: gallery
+    heading: Serviços reais
+    images:
+      - src: ../../assets/uploads/galeria/escavacao-panoramica.jpg
+        alt: Escavação panorâmica em serviço de esgoto no Hauer, Curitiba
+      - src: ../../assets/uploads/galeria/caminhao-limpa-fossa.jpg
+        alt: Abertura de vala com caminhão em serviço no Hauer, Curitiba
+      - src: ../../assets/uploads/galeria/detalhe-vara-buraco.jpg
+        alt: Detalhe de vara e cano em serviço de desentupimento no Hauer, Curitiba
 ---

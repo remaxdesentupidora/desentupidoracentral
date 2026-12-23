@@ -61,4 +61,13 @@ blocks:
     body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
+  - type: gallery
+    heading: Serviços reais
+    images:
+      - src: ../../assets/uploads/galeria/sumidouro-sob-deck.jpg
+        alt: Sumidouro sob deck em serviço em Campo Largo, PR
+      - src: ../../assets/uploads/galeria/caminhao-limpa-fossa.jpg
+        alt: Caminhão limpa-fossa da Desentupidora Central em Campo Largo, PR
+      - src: ../../assets/uploads/galeria/fossa-sumidouro-instalado.jpg
+        alt: Fossa e sumidouro em terreno durante serviço em Campo Largo, PR
 ---

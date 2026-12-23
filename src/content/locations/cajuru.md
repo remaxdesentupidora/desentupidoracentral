@@ -62,4 +62,13 @@ blocks:
     body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.'
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
+  - type: gallery
+    heading: Serviços reais
+    images:
+      - src: ../../assets/uploads/galeria/vala-profunda-tubo-pvc.jpg
+        alt: Vala profunda com tubulação em serviço de esgoto no Cajuru, Curitiba
+      - src: ../../assets/uploads/galeria/tecnico-vala-visto-cima.jpg
+        alt: Técnico da Desentupidora Central em vala de esgoto no Cajuru, Curitiba
+      - src: ../../assets/uploads/galeria/esgotamento-area-alagada.jpg
+        alt: Esgotamento de área externa em serviço no Cajuru, Curitiba
 ---

@@ -62,4 +62,13 @@ blocks:
     body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
+  - type: gallery
+    heading: Serviços reais
+    images:
+      - src: ../../assets/uploads/galeria/succao-bueiro-mangueira.jpg
+        alt: Sucção de bueiro com caminhão em serviço no Pinheirinho, Curitiba
+      - src: ../../assets/uploads/galeria/tecnico-vala-visto-cima.jpg
+        alt: Técnico da Desentupidora Central em vala de esgoto no Pinheirinho, Curitiba
+      - src: ../../assets/uploads/galeria/vala-tubo-pvc-muro.jpg
+        alt: Vala com tubo junto ao muro em serviço no Pinheirinho, Curitiba
 ---
