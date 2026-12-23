@@ -62,4 +62,13 @@ blocks:
     body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.'
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
+  - type: gallery
+    heading: Serviços reais
+    images:
+      - src: ../../assets/uploads/galeria/escavacao-tubulacao-enterrada.jpg
+        alt: Escavação de tubulação enterrada em serviço de esgoto no Portão, Curitiba
+      - src: ../../assets/uploads/galeria/tecnico-escavacao.jpg
+        alt: Técnico da Desentupidora Central em escavação no Portão, Curitiba
+      - src: ../../assets/uploads/galeria/sumidouro-aneis-concreto.jpg
+        alt: Sumidouro com anéis de concreto em serviço no Portão, Curitiba
 ---

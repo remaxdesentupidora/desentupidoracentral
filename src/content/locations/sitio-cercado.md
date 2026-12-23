@@ -62,4 +62,13 @@ blocks:
     body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.'
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
+  - type: gallery
+    heading: Serviços reais
+    images:
+      - src: ../../assets/uploads/galeria/fossa-sumidouro-terreno.jpg
+        alt: Fossa e sumidouro em terreno durante serviço no Sítio Cercado, Curitiba
+      - src: ../../assets/uploads/galeria/vala-caixa-gordura.jpg
+        alt: Vala com caixa de gordura em serviço no Sítio Cercado, Curitiba
+      - src: ../../assets/uploads/galeria/tecnico-cavando-chapeu-vala.jpg
+        alt: Técnico da Desentupidora Central cavando vala no Sítio Cercado, Curitiba
 ---
