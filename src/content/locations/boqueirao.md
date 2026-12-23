@@ -62,13 +62,13 @@ blocks:
     body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
-- type: gallery
-  heading: Serviços reais
-  images:
-    - src: ../../assets/uploads/galeria/escavacao-gramado-tubulacao.jpg
-      alt: Escavação em gramado para troca de tubulação no Boqueirão, Curitiba
-    - src: ../../assets/uploads/galeria/detalhe-tecnico-vara.jpg
-      alt: Detalhe de técnico com vara profissional em serviço de desentupimento no Boqueirão, Curitiba
-    - src: ../../assets/uploads/galeria/caixa-gordura-enterrada.jpg
-      alt: Caixa de gordura enterrada em serviço no Boqueirão, Curitiba
+  - type: gallery
+    heading: Serviços reais
+    images:
+      - src: ../../assets/uploads/galeria/escavacao-gramado-tubulacao.jpg
+        alt: Escavação em gramado para troca de tubulação no Boqueirão, Curitiba
+      - src: ../../assets/uploads/galeria/detalhe-tecnico-vara.jpg
+        alt: Detalhe de técnico com vara profissional em serviço de desentupimento no Boqueirão, Curitiba
+      - src: ../../assets/uploads/galeria/caixa-gordura-enterrada.jpg
+        alt: Caixa de gordura enterrada em serviço no Boqueirão, Curitiba
 ---

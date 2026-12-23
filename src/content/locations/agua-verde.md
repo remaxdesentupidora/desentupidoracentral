@@ -7,10 +7,10 @@ locationType: bairro
 parentLocationSlug: curitiba
 regional: "Fazendinha/Portão"
 relatedServiceSlugs:
-    - desentupimento-de-ralo
-    - desentupimento-de-esgoto
-    - desentupimento-de-vaso-sanitario
-    - desentupimento-de-pia
+  - desentupimento-de-ralo
+  - desentupimento-de-esgoto
+  - desentupimento-de-vaso-sanitario
+  - desentupimento-de-pia
 publishedDate: 2026-09-14
 updatedDate: 2026-12-21
 blocks:
@@ -59,7 +59,16 @@ blocks:
         answer: Chame no WhatsApp, diga o endereço, o ponto entupido e desde quando o problema começou. A equipe combina o atendimento com você.
   - type: cta
     heading: Entupiu na Água Verde?
-    body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.
+    body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.'
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
+  - type: gallery
+    heading: Serviços reais
+    images:
+      - src: ../../assets/uploads/galeria/tecnico-escavacao-vala-esgoto.jpg
+        alt: Técnico em escavação de vala de esgoto em Água Verde, Curitiba
+      - src: ../../assets/uploads/galeria/desentupimento-maquina-esgoto.jpg
+        alt: Máquina de desentupimento em serviço de esgoto em Água Verde, Curitiba
+      - src: ../../assets/uploads/galeria/vala-tubulacao.jpg
+        alt: Vala com tubulação de esgoto em Água Verde, Curitiba
 ---

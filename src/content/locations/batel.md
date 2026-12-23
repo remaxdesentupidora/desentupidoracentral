@@ -20,6 +20,8 @@ blocks:
     cta:
       label: Solicitar orçamento
       href: /whatsapp
+    checklist:
+      - Plantão 24 horas, todos os dias
   - type: text
     heading: 'Desentupidora no Batel: prédios de alto padrão e vida noturna intensa'
     body: |
@@ -27,6 +29,16 @@ blocks:
 
       Atendemos todo o Batel com [desentupimento de ralo](/servicos/desentupimento-de-ralo/), [desentupimento de pia](/servicos/desentupimento-de-pia/), [desentupimento de vaso sanitário](/servicos/desentupimento-de-vaso-sanitario/) e [desentupimento de esgoto](/servicos/desentupimento-de-esgoto/), 24 horas por dia, todos os dias. Para comércio de alimentação, o atendimento pode ser combinado para fora do horário de pico, de modo a não parar o funcionamento da casa.
     - type: text
+    heading: Problemas mais comuns no Batel
+    body: |
+      - **Caixa de gordura de restaurante e bar.** É o chamado comercial típico do bairro: gordura acumulada trava a pia da cozinha, gera mau cheiro e pode fazer a água voltar no meio do serviço. A limpeza da caixa e do ramal resolve o ponto e evita repetição em poucos dias.
+
+      - **Coluna de prédio residencial.** Nos edifícios da Avenida Batel e das ruas internas, retorno em mais de uma unidade ou nos andares baixos indica obstrução na coluna. O serviço é na rede comum, com aviso ao síndico e à portaria.
+
+      - **Ralo e vaso de banheiro de apartamento.** Suítes e lavabos com uso intenso apresentam ralo lento, borbulhamento na descarga e cheiro de esgoto — sinais de ramal parcialmente obstruído, que tende a fechar de vez.
+
+      - **Rede de lojas e shoppings.** Lojas de rua e operações dentro dos shoppings do bairro pedem atendimento discreto e combinado: ralo de área de serviço, pia de copa e rede interna, com horário ajustado à rotina do local.
+  - type: text
     heading: Atendimento no Batel e nos bairros vizinhos
     body: |
       O Batel faz parte da regional da Matriz e fica ao lado de bairros atendidos da mesma forma: [Água Verde](/locais/agua-verde/), Bigorrilho, Centro e Seminário, além do restante de [Curitiba](/locais/curitiba/). Quem está na divisa do bairro não precisa se preocupar com limite de área: o chamado é registrado pelo endereço.
@@ -47,16 +59,16 @@ blocks:
         answer: Pelo WhatsApp, informando endereço, ponto entupido e, se for comércio, o horário em que o local pode receber a equipe.
   - type: cta
     heading: Entupiu no Batel?
-    body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.'
+    body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.''
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
-- type: gallery
-  heading: Serviços reais
-  images:
-    - src: ../../assets/uploads/galeria/tecnico-cavando-vala-esgoto.jpg
-      alt: Técnico da Desentupidora Central cavando vala para desentupimento de esgoto no Batel, Curitiba
-    - src: ../../assets/uploads/galeria/caminhao-hidrojateamento-bueiro.jpg
-      alt: Caminhão de hidrojateamento em serviço de desentupimento de bueiro no Batel, Curitiba
-    - src: ../../assets/uploads/galeria/caixa-inspecao-esgoto.jpg
-      alt: Caixa de inspeção de esgoto em serviço no Batel, Curitiba
+  - type: gallery
+    heading: Serviços reais
+    images:
+      - src: ../../assets/uploads/galeria/tecnico-cavando-vala-esgoto.jpg
+        alt: Técnico cavando vala de esgoto no Batel, Curitiba
+      - src: ../../assets/uploads/galeria/caminhao-hidrojateamento-bueiro.jpg
+        alt: Caminhão de hidrojateamento em bueiro no Batel, Curitiba
+      - src: ../../assets/uploads/galeria/caixa-inspecao-esgoto.jpg
+        alt: Caixa de inspeção de esgoto em serviço no Batel, Curitiba
 ---
