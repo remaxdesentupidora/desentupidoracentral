@@ -62,4 +62,13 @@ blocks:
     body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
+  - type: gallery
+    heading: Serviços reais
+    images:
+      - src: ../../assets/uploads/galeria/caixa-inspecao-calcamento.jpg
+        alt: Caixa de inspeção no calçamento no Bairro Alto, Curitiba
+      - src: ../../assets/uploads/galeria/caminhao-limpa-fossa.jpg
+        alt: Caminhão limpa-fossa em serviço no Bairro Alto, Curitiba
+      - src: ../../assets/uploads/galeria/desentupimento-maquina-ralo.jpg
+        alt: Máquina de desentupimento em ralo no Bairro Alto, Curitiba
 ---

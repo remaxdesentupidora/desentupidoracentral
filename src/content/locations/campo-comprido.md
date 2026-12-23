@@ -62,4 +62,13 @@ blocks:
     body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
+  - type: gallery
+    heading: Serviços reais
+    images:
+      - src: ../../assets/uploads/galeria/vala-tubulacao-pvc.jpg
+        alt: Vala com tubulação de PVC no Campo Comprido, Curitiba
+      - src: ../../assets/uploads/galeria/abertura-canal-parede.jpg
+        alt: Abertura de canal na parede durante desentupimento no Campo Comprido, Curitiba
+      - src: ../../assets/uploads/galeria/caixa-de-gordura-aberta.jpg
+        alt: Caixa de gordura aberta para limpeza no Campo Comprido, Curitiba
 ---

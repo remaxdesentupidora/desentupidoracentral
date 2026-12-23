@@ -62,4 +62,13 @@ blocks:
     body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
+  - type: gallery
+    heading: Serviços reais
+    images:
+      - src: ../../assets/uploads/galeria/sumidouro-sob-deck.jpg
+        alt: Sumidouro instalado sob deck no Tarumã, Curitiba
+      - src: ../../assets/uploads/galeria/tecnico-cavando-chapeu.jpg
+        alt: Técnico cavando com chapéu no Tarumã, Curitiba
+      - src: ../../assets/uploads/galeria/tecnico-cavando-vala.jpg
+        alt: Técnico cavando vala de esgoto no Tarumã, Curitiba
 ---
