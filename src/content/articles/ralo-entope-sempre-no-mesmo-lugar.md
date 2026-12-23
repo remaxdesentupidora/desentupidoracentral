@@ -13,7 +13,7 @@ tags:
   - ralo
   - manutenção preventiva
 relatedServiceSlug: desentupimento-de-ralo
-publishedDate: 2026-09-14
+publishedDate: 2026-09-08
 ---
 
 Quando um ralo específico entope com frequência, enquanto os outros da casa funcionam sem problema, geralmente não é coincidência nem falta de cuidado — é uma característica da rota que a água percorre até aquele ponto.
