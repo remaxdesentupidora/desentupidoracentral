@@ -62,4 +62,13 @@ blocks:
     body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
+  - type: gallery
+    heading: Serviços reais
+    images:
+      - src: ../../assets/uploads/galeria/caixa-de-gordura-aberta.jpg
+        alt: Caixa de gordura aberta durante limpeza no Alto Boqueirão, Curitiba
+      - src: ../../assets/uploads/galeria/escavacao-tubulacao.jpg
+        alt: Escavação com tubulação exposta no Alto Boqueirão, Curitiba
+      - src: ../../assets/uploads/galeria/tecnico-vala-vista-ampla.jpg
+        alt: Técnico em vala de esgoto no Alto Boqueirão, Curitiba
 ---
