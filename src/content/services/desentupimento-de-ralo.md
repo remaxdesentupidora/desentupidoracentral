@@ -54,6 +54,15 @@ blocks:
         answer: Em entupimentos simples pode ajudar, mas o uso repetido pode desgastar a tubulação com o tempo. Para entupimentos recorrentes, o ideal é uma avaliação profissional.
       - question: O ralo entupido pode indicar um problema maior na tubulação?
         answer: Sim, principalmente se mais de um ponto da casa apresentar o mesmo sintoma ao mesmo tempo — nesse caso vale investigar a rede antes de tratar só o sintoma.
+  - type: gallery
+    heading: Serviços reais
+    images:
+      - src: ../../assets/uploads/galeria/detalhe-vara-buraco.jpg
+        alt: "Detalhe de técnico trabalhando com vara em buraco de esgoto"
+      - src: ../../assets/uploads/galeria/detalhe-tecnico-vara.jpg
+        alt: "Técnico desobstruindo tubulação com vara"
+      - src: ../../assets/uploads/galeria/escavacao-panoramica.jpg
+        alt: "Escavação para rede de esgoto em andamento"
   - type: cta
     heading: Ralo entupido agora?
     body: Fale com a gente pelo WhatsApp e receba atendimento rápido.

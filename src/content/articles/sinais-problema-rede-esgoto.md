@@ -13,7 +13,7 @@ tags:
   - esgoto
   - manutenção preventiva
 relatedServiceSlug: desentupimento-de-esgoto
-publishedDate: 2026-09-14
+publishedDate: 2026-08-25
 ---
 
 Um ralo entupido isolado costuma ter causa simples e local. Mas quando o problema está na rede de esgoto, os sinais aparecem em mais de um ponto ao mesmo tempo — e tratar só o sintoma isolado não resolve.

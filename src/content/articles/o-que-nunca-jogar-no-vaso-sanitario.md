@@ -13,7 +13,7 @@ tags:
   - vaso sanitário
   - manutenção preventiva
 relatedServiceSlug: desentupimento-de-vaso-sanitario
-publishedDate: 2026-09-14
+publishedDate: 2026-10-06
 ---
 
 O vaso sanitário só foi projetado pra lidar bem com dejetos humanos e papel higiênico em quantidade moderada. Vários itens comuns em casa, mesmo pequenos, causam problema com o tempo.
