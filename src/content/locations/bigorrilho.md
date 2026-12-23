@@ -62,4 +62,13 @@ blocks:
     body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
+  - type: gallery
+    heading: Serviços reais
+    images:
+      - src: ../../assets/uploads/galeria/caixa-de-gordura-aberta.jpg
+        alt: Caixa de gordura aberta para limpeza no Bigorrilho, Curitiba
+      - src: ../../assets/uploads/galeria/tecnico-cavando-vala.jpg
+        alt: Técnico cavando vala de esgoto no Bigorrilho, Curitiba
+      - src: ../../assets/uploads/galeria/escavacao-tubulacao.jpg
+        alt: Escavação de tubulação de esgoto no Bigorrilho, Curitiba
 ---

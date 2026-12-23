@@ -62,4 +62,13 @@ blocks:
     body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
+  - type: gallery
+    heading: Serviços reais
+    images:
+      - src: ../../assets/uploads/galeria/desentupimento-maquina-ralo.jpg
+        alt: Máquina de desentupimento em ralo na Boa Vista, Curitiba
+      - src: ../../assets/uploads/galeria/escavacao-gramado.jpg
+        alt: Escavação no gramado para reparo de esgoto na Boa Vista, Curitiba
+      - src: ../../assets/uploads/galeria/sumidouro-aneis-concreto.jpg
+        alt: Sumidouro com anéis de concreto na Boa Vista, Curitiba
 ---

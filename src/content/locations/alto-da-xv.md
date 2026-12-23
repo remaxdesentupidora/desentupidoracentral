@@ -62,4 +62,13 @@ blocks:
     body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
+  - type: gallery
+    heading: Serviços reais
+    images:
+      - src: ../../assets/uploads/galeria/caminhao-limpa-fossa.jpg
+        alt: Caminhão limpa-fossa em serviço no Alto da XV, Curitiba
+      - src: ../../assets/uploads/galeria/desentupimento-maquina-ralo.jpg
+        alt: Máquina de desentupimento em ralo no Alto da XV, Curitiba
+      - src: ../../assets/uploads/galeria/vala-tubo-pvc-muro.jpg
+        alt: Vala com tubo de PVC junto ao muro no Alto da XV, Curitiba
 ---

@@ -62,4 +62,13 @@ blocks:
     body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
+  - type: gallery
+    heading: Serviços reais
+    images:
+      - src: ../../assets/uploads/galeria/escavacao-gramado.jpg
+        alt: Escavação no gramado para reparo de esgoto no Capão Raso, Curitiba
+      - src: ../../assets/uploads/galeria/fossa-sumidouro-instalado.jpg
+        alt: Fossa e sumidouro instalados no Capão Raso, Curitiba
+      - src: ../../assets/uploads/galeria/tecnico-cavando-chapeu.jpg
+        alt: Técnico cavando vala de esgoto no Capão Raso, Curitiba
 ---
