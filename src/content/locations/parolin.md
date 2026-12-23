@@ -62,4 +62,13 @@ blocks:
     body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
+  - type: gallery
+    heading: Serviços reais
+    images:
+      - src: ../../assets/uploads/galeria/desentupimento-maquina-ralo.jpg
+        alt: Desentupimento com máquina em ralo no Parolin, Curitiba
+      - src: ../../assets/uploads/galeria/vala-profunda-tubo-pvc.jpg
+        alt: Vala profunda com tubo de PVC durante serviço no Parolin, Curitiba
+      - src: ../../assets/uploads/galeria/caminhao-limpa-fossa.jpg
+        alt: Caminhão limpa-fossa em atendimento no Parolin, Curitiba
 ---

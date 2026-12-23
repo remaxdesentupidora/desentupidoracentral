@@ -62,4 +62,13 @@ blocks:
     body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
+  - type: gallery
+    heading: Serviços reais
+    images:
+      - src: ../../assets/uploads/galeria/esgotamento-area-alagada.jpg
+        alt: Esgotamento de área alagada na Riviera, Curitiba
+      - src: ../../assets/uploads/galeria/detalhe-vara-buraco.jpg
+        alt: Detalhe de vara em buraco durante desentupimento na Riviera, Curitiba
+      - src: ../../assets/uploads/galeria/vala-caixa-valvula.jpg
+        alt: Vala com caixa e válvula na Riviera, Curitiba
 ---
