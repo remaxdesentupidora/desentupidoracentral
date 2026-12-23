@@ -62,13 +62,13 @@ blocks:
     body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.'
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
-  - type: gallery
-    heading: Serviços reais
-    images:
-      - src: ../../assets/uploads/galeria/tecnico-cavando-vala-esgoto.jpg
-        alt: Técnico da Desentupidora Central cavando vala para desentupimento de esgoto no Batel, Curitiba
-      - src: ../../assets/uploads/galeria/caminhao-hidrojateamento-bueiro.jpg
-        alt: Caminhão de hidrojateamento em serviço de desentupimento de bueiro no Batel, Curitiba
-      - src: ../../assets/uploads/galeria/caixa-inspecao-esgoto.jpg
-        alt: Caixa de inspeção de esgoto em serviço no Batel, Curitiba
+- type: gallery
+  heading: Serviços reais
+  images:
+    - src: ../../assets/uploads/galeria/tecnico-cavando-vala-esgoto.jpg
+      alt: Técnico da Desentupidora Central cavando vala para desentupimento de esgoto no Batel, Curitiba
+    - src: ../../assets/uploads/galeria/caminhao-hidrojateamento-bueiro.jpg
+      alt: Caminhão de hidrojateamento em serviço de desentupimento de bueiro no Batel, Curitiba
+    - src: ../../assets/uploads/galeria/caixa-inspecao-esgoto.jpg
+      alt: Caixa de inspeção de esgoto em serviço no Batel, Curitiba
 ---
