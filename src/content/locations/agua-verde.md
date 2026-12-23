@@ -61,11 +61,11 @@ blocks:
   heading: Serviços reais
   images:
       - src: ../../assets/uploads/galeria/tecnico-escavacao-vala-esgoto.jpg
-        alt: Técnico da Desentupidora Central em serviço de esgoto em Água Verde, Curitiba
+        alt: "Técnico da Desentupidora Central em serviço de esgoto em Água Verde, Curitiba"
       - src: ../../assets/uploads/galeria/desentupimento-maquina-esgoto.jpg
-        alt: Técnico da Desentupidora Central com máquina profissional em serviço de desentupimento em Água Verde, Curitiba
+        alt: "Técnico da Desentupidora Central com máquina profissional em serviço de desentupimento em Água Verde, Curitiba"
       - src: ../../assets/uploads/galeria/vala-tubulacao.jpg
-        alt: Vala com tubulação nova em serviço de esgoto em Água Verde, Curitiba
+        alt: "Vala com tubulação nova em serviço de esgoto em Água Verde, Curitiba"
 - type: cta
     heading: Entupiu na Água Verde?
     body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.'
