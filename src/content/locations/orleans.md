@@ -67,8 +67,8 @@ blocks:
     images:
       - src: ../../assets/uploads/galeria/escavacao-tubulacao.jpg
         alt: Escavação com tubulação exposta durante serviço de desentupimento no Orleans, Curitiba
-    - src: ../../assets/uploads/galeria/tecnico-vala-visto-cima.jpg
-      alt: Técnico trabalhando em vala visto de cima no Orleans, Curitiba
+      - src: ../../assets/uploads/galeria/tecnico-vala-visto-cima.jpg
+        alt: Técnico trabalhando em vala visto de cima no Orleans, Curitiba
       - src: ../../assets/uploads/galeria/caixa-de-gordura-aberta.jpg
         alt: Caixa de gordura aberta para limpeza no Orleans, Curitiba
-        ---
+---
