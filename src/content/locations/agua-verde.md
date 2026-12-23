@@ -7,10 +7,10 @@ locationType: bairro
 parentLocationSlug: curitiba
 regional: "Fazendinha/Portão"
 relatedServiceSlugs:
-  - desentupimento-de-ralo
-  - desentupimento-de-esgoto
-  - desentupimento-de-vaso-sanitario
-  - desentupimento-de-pia
+    - desentupimento-de-ralo
+    - desentupimento-de-esgoto
+    - desentupimento-de-vaso-sanitario
+    - desentupimento-de-pia
 publishedDate: 2026-09-14
 updatedDate: 2026-12-21
 blocks:
