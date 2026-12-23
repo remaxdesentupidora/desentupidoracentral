@@ -20,8 +20,6 @@ blocks:
     cta:
       label: Solicitar orçamento
       href: /whatsapp
-    checklist:
-      - Plantão 24 horas, todos os dias
   - type: text
     heading: 'Desentupidora no Batel: prédios de alto padrão e vida noturna intensa'
     body: |
