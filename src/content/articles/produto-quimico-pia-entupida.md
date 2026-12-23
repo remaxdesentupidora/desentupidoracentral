@@ -13,7 +13,7 @@ tags:
   - pia
   - manutenção preventiva
 relatedServiceSlug: desentupimento-de-pia
-publishedDate: 2026-09-14
+publishedDate: 2026-09-22
 ---
 
 Produto químico desentupidor é uma solução rápida para entupimentos simples, mas não é indicado pra toda situação — usado do jeito errado, pode piorar o problema em vez de resolver.
