@@ -62,4 +62,13 @@ blocks:
     body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
+  - type: gallery
+    heading: Serviços reais
+    images:
+      - src: ../../assets/uploads/galeria/detalhe-vara-buraco.jpg
+        alt: Detalhe de vara em buraco de inspeção no Capão da Imbuia, Curitiba
+      - src: ../../assets/uploads/galeria/sumidouro-sob-deck.jpg
+        alt: Sumidouro instalado sob deck no Capão da Imbuia, Curitiba
+      - src: ../../assets/uploads/galeria/vala-tubulacao-pvc.jpg
+        alt: Vala com tubulação de PVC no Capão da Imbuia, Curitiba
 ---

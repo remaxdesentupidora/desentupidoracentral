@@ -62,4 +62,13 @@ blocks:
     body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
+  - type: gallery
+    heading: Serviços reais
+    images:
+      - src: ../../assets/uploads/galeria/caixa-inspecao-calcamento.jpg
+        alt: Caixa de inspeção no calçamento no Cristo Rei, Curitiba
+      - src: ../../assets/uploads/galeria/succao-bueiro-mangueira.jpg
+        alt: Sucção de bueiro com mangueira no Cristo Rei, Curitiba
+      - src: ../../assets/uploads/galeria/vala-profunda-tubo-pvc.jpg
+        alt: Vala profunda com tubo de PVC no Cristo Rei, Curitiba
 ---

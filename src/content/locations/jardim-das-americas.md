@@ -62,4 +62,13 @@ blocks:
     body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
+  - type: gallery
+    heading: Serviços reais
+    images:
+      - src: ../../assets/uploads/galeria/esgotamento-area-alagada.jpg
+        alt: Esgotamento de área alagada no Jardim das Américas, Curitiba
+      - src: ../../assets/uploads/galeria/tecnico-vala-vista-ampla.jpg
+        alt: Técnico em vala de esgoto em vista ampla no Jardim das Américas, Curitiba
+      - src: ../../assets/uploads/galeria/sumidouro-aneis-concreto.jpg
+        alt: Sumidouro com anéis de concreto no Jardim das Américas, Curitiba
 ---
