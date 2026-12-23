@@ -62,4 +62,13 @@ blocks:
     body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
+  - type: gallery
+    heading: Serviços reais
+    images:
+      - src: ../../assets/uploads/galeria/detalhe-tecnico-vara.jpg
+        alt: Detalhe técnico de vara de desentupimento no Seminário, Curitiba
+      - src: ../../assets/uploads/galeria/escavacao-panoramica.jpg
+        alt: Vista panorâmica de escavação no Seminário, Curitiba
+      - src: ../../assets/uploads/galeria/tecnico-cavando-chapeu.jpg
+        alt: Técnico cavando vala no Seminário, Curitiba
 ---

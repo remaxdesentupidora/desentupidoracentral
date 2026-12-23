@@ -62,4 +62,13 @@ blocks:
     body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
+  - type: gallery
+    heading: Serviços reais
+    images:
+      - src: ../../assets/uploads/galeria/tecnico-escavacao-vala-esgoto.jpg
+        alt: Técnico em escavação de vala de esgoto no Umbará, Curitiba
+      - src: ../../assets/uploads/galeria/tecnico-vala-visto-cima.jpg
+        alt: Técnico em vala visto de cima no Umbará, Curitiba
+      - src: ../../assets/uploads/galeria/vala-caixa-valvula.jpg
+        alt: Vala com caixa e válvula no Umbará, Curitiba
 ---
