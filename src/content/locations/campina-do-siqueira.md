@@ -62,4 +62,13 @@ blocks:
     body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
+  - type: gallery
+    heading: Serviços reais
+    images:
+      - src: ../../assets/uploads/galeria/escavacao-panoramica.jpg
+        alt: Escavação panorâmica para reparo de esgoto na Campina do Siqueira, Curitiba
+      - src: ../../assets/uploads/galeria/fossa-sumidouro-instalado.jpg
+        alt: Fossa e sumidouro instalados na Campina do Siqueira, Curitiba
+      - src: ../../assets/uploads/galeria/tecnico-vala-visto-cima.jpg
+        alt: Técnico em vala visto de cima na Campina do Siqueira, Curitiba
 ---

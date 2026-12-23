@@ -62,4 +62,13 @@ blocks:
     body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
+  - type: gallery
+    heading: Serviços reais
+    images:
+      - src: ../../assets/uploads/galeria/desentupimento-maquina-ralo.jpg
+        alt: Desentupimento com máquina em ralo no Abranches, Curitiba
+      - src: ../../assets/uploads/galeria/tecnico-cavando-vala.jpg
+        alt: Técnico cavando vala para reparo de esgoto no Abranches, Curitiba
+      - src: ../../assets/uploads/galeria/vala-tubulacao-pvc.jpg
+        alt: Vala com tubulação de PVC instalada no Abranches, Curitiba
 ---

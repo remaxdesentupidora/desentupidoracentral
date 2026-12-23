@@ -62,4 +62,13 @@ blocks:
     body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
+  - type: gallery
+    heading: Serviços reais
+    images:
+      - src: ../../assets/uploads/galeria/caixa-esgoto-agua-turva.jpg
+        alt: Caixa de esgoto com água turva na Cachoeira, Curitiba
+      - src: ../../assets/uploads/galeria/escavacao-gramado.jpg
+        alt: Escavação em gramado para reparo na Cachoeira, Curitiba
+      - src: ../../assets/uploads/galeria/vala-caixa-valvula.jpg
+        alt: Vala com caixa e válvula na Cachoeira, Curitiba
 ---
