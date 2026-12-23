@@ -57,12 +57,7 @@ blocks:
         answer: Na maioria dos casos, gordura acumulada na tubulação ou caixa de gordura cheia. O desentupimento resolve o ponto, e a equipe orienta sobre a limpeza periódica da caixa para o problema não voltar tão cedo.
       - question: Como peço o atendimento na Água Verde?
         answer: Chame no WhatsApp, diga o endereço, o ponto entupido e desde quando o problema começou. A equipe combina o atendimento com você.
-  - type: cta
-    heading: Entupiu na Água Verde?
-    body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.'
-    buttonLabel: Chamar no WhatsApp
-    buttonHref: /whatsapp
-- type: gallery
+  - type: gallery
   heading: Serviços reais
   images:
     - src: ../../assets/uploads/galeria/tecnico-escavacao-vala-esgoto.jpg
@@ -71,4 +66,9 @@ blocks:
       alt: Técnico da Desentupidora Central com máquina profissional em serviço de desentupimento em Água Verde, Curitiba
     - src: ../../assets/uploads/galeria/vala-tubulacao.jpg
       alt: Vala com tubulação nova em serviço de esgoto em Água Verde, Curitiba
+- type: cta
+    heading: Entupiu na Água Verde?
+    body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.'
+    buttonLabel: Chamar no WhatsApp
+    buttonHref: /whatsapp
 ---
