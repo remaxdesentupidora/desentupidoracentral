@@ -62,4 +62,13 @@ blocks:
     body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
+  - type: gallery
+    heading: Serviços reais
+    images:
+      - src: ../../assets/uploads/galeria/abertura-canal-parede.jpg
+        alt: Abertura de canal na parede durante serviço no Pilarzinho, Curitiba
+      - src: ../../assets/uploads/galeria/sumidouro-aneis-concreto.jpg
+        alt: Sumidouro com anéis de concreto instalado no Pilarzinho, Curitiba
+      - src: ../../assets/uploads/galeria/tecnico-cavando-vala.jpg
+        alt: Técnico cavando vala para desentupimento no Pilarzinho, Curitiba
 ---

@@ -62,4 +62,13 @@ blocks:
     body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
+  - type: gallery
+    heading: Serviços reais
+    images:
+      - src: ../../assets/uploads/galeria/succao-bueiro-mangueira.jpg
+        alt: Sucção em bueiro com mangueira durante limpeza em Quatro Barras, PR
+      - src: ../../assets/uploads/galeria/vala-tubo-pvc-muro.jpg
+        alt: Vala com tubo de PVC junto ao muro em Quatro Barras, PR
+      - src: ../../assets/uploads/galeria/tecnico-escavacao-vala-esgoto.jpg
+        alt: Técnico em escavação de vala de esgoto em Quatro Barras, PR
 ---

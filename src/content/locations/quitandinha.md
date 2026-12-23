@@ -62,4 +62,13 @@ blocks:
     body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
+  - type: gallery
+    heading: Serviços reais
+    images:
+      - src: ../../assets/uploads/galeria/detalhe-tecnico-vara.jpg
+        alt: Detalhe técnico de vara usada no desentupimento em Quitandinha, PR
+      - src: ../../assets/uploads/galeria/escavacao-panoramica.jpg
+        alt: Vista panorâmica de escavação em Quitandinha, PR
+      - src: ../../assets/uploads/galeria/sumidouro-sob-deck.jpg
+        alt: Sumidouro instalado sob deck em Quitandinha, PR
 ---
