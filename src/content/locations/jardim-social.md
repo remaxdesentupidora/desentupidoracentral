@@ -62,4 +62,13 @@ blocks:
     body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
+  - type: gallery
+    heading: Serviços reais
+    images:
+      - src: ../../assets/uploads/galeria/sumidouro-sob-deck.jpg
+        alt: Sumidouro instalado sob deck no Jardim Social, Curitiba
+      - src: ../../assets/uploads/galeria/caminhao-limpa-fossa.jpg
+        alt: Caminhão limpa-fossa em serviço no Jardim Social, Curitiba
+      - src: ../../assets/uploads/galeria/caixa-de-gordura-aberta.jpg
+        alt: Caixa de gordura aberta durante desentupimento no Jardim Social, Curitiba
 ---

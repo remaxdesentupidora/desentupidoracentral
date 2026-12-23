@@ -62,4 +62,13 @@ blocks:
     body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
+  - type: gallery
+    heading: Serviços reais
+    images:
+      - src: ../../assets/uploads/galeria/detalhe-vara-buraco.jpg
+        alt: Detalhe de vara de desentupimento em buraco no Cabral, Curitiba
+      - src: ../../assets/uploads/galeria/escavacao-panoramica.jpg
+        alt: Escavação panorâmica de esgoto no Cabral, Curitiba
+      - src: ../../assets/uploads/galeria/tecnico-vala-visto-cima.jpg
+        alt: Técnico em vala de esgoto visto de cima no Cabral, Curitiba
 ---

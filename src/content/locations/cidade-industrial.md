@@ -62,4 +62,13 @@ blocks:
     body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
+  - type: gallery
+    heading: Serviços reais
+    images:
+      - src: ../../assets/uploads/galeria/abertura-canal-parede.jpg
+        alt: Abertura de canal na parede na Cidade Industrial, Curitiba
+      - src: ../../assets/uploads/galeria/escavacao-gramado.jpg
+        alt: Escavação em gramado na Cidade Industrial, Curitiba
+      - src: ../../assets/uploads/galeria/vala-tubo-pvc-muro.jpg
+        alt: Vala com tubo de PVC junto ao muro na Cidade Industrial, Curitiba
 ---

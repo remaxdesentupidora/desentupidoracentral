@@ -62,4 +62,13 @@ blocks:
     body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
+  - type: gallery
+    heading: Serviços reais
+    images:
+      - src: ../../assets/uploads/galeria/tecnico-cavando-chapeu.jpg
+        alt: Técnico de chapéu cavando vala no Hugo Lange, Curitiba
+      - src: ../../assets/uploads/galeria/vala-caixa-valvula.jpg
+        alt: Vala com caixa e válvula no Hugo Lange, Curitiba
+      - src: ../../assets/uploads/galeria/vala-tubulacao-pvc.jpg
+        alt: Vala com tubulação de PVC no Hugo Lange, Curitiba
 ---
