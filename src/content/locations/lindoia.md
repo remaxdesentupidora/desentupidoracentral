@@ -62,4 +62,13 @@ blocks:
     body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
+  - type: gallery
+    heading: Serviços reais
+    images:
+      - src: ../../assets/uploads/galeria/tecnico-vala-visto-cima.jpg
+        alt: Técnico trabalhando em vala, visto de cima, no Lindóia, Curitiba
+      - src: ../../assets/uploads/galeria/caminhao-limpa-fossa.jpg
+        alt: Caminhão limpa-fossa em atendimento no Lindóia, Curitiba
+      - src: ../../assets/uploads/galeria/escavacao-panoramica.jpg
+        alt: Vista panorâmica de escavação para serviço de esgoto no Lindóia, Curitiba
 ---

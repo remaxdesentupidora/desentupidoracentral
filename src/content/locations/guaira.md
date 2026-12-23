@@ -62,4 +62,13 @@ blocks:
     body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
+  - type: gallery
+    heading: Serviços reais
+    images:
+      - src: ../../assets/uploads/galeria/fossa-sumidouro-instalado.jpg
+        alt: Fossa e sumidouro instalados durante obra em Guaíra, PR
+      - src: ../../assets/uploads/galeria/sumidouro-aneis-concreto.jpg
+        alt: Sumidouro com anéis de concreto instalado em Guaíra, PR
+      - src: ../../assets/uploads/galeria/vala-tubo-pvc-muro.jpg
+        alt: Vala com tubo de PVC junto ao muro em Guaíra, PR
 ---

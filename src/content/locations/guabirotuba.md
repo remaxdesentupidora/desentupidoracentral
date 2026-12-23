@@ -62,4 +62,13 @@ blocks:
     body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
+  - type: gallery
+    heading: Serviços reais
+    images:
+      - src: ../../assets/uploads/galeria/caixa-inspecao-calcamento.jpg
+        alt: Caixa de inspeção no calçamento durante atendimento em Guabirotuba, Curitiba
+      - src: ../../assets/uploads/galeria/escavacao-panoramica.jpg
+        alt: Vista panorâmica de escavação para serviço de esgoto em Guabirotuba, Curitiba
+      - src: ../../assets/uploads/galeria/vala-caixa-valvula.jpg
+        alt: Vala com caixa e válvula durante reparo em Guabirotuba, Curitiba
 ---

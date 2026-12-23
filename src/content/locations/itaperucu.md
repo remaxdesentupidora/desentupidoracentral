@@ -62,4 +62,13 @@ blocks:
     body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
+  - type: gallery
+    heading: Serviços reais
+    images:
+      - src: ../../assets/uploads/galeria/detalhe-tecnico-vara.jpg
+        alt: Detalhe técnico do trabalho com vara durante desentupimento em Itaperuçu, PR
+      - src: ../../assets/uploads/galeria/succao-bueiro-mangueira.jpg
+        alt: Sucção em bueiro com mangueira durante limpeza em Itaperuçu, PR
+      - src: ../../assets/uploads/galeria/tecnico-vala-vista-ampla.jpg
+        alt: Técnico trabalhando em vala, em vista ampla, em Itaperuçu, PR
 ---
