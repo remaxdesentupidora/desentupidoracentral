@@ -28,7 +28,7 @@ blocks:
       O Batel concentra prédios residenciais de alto padrão, shoppings como o Crystal e o Pátio Batel, e uma das vidas noturnas mais movimentadas de Curitiba, com restaurantes e bares na Avenida Batel, na Rua Bispo Dom José e no entorno da Praça da Espanha. Os chamados do bairro seguem esse perfil: em apartamento, coluna de esgoto, ramal de banheiro e área de serviço; em restaurante e bar, caixa de gordura e pia de cozinha são os campeões de pedido, porque o volume de gordura é alto e o entupimento costuma aparecer justamente no horário de movimento.
 
       Atendemos todo o Batel com [desentupimento de ralo](/servicos/desentupimento-de-ralo/), [desentupimento de pia](/servicos/desentupimento-de-pia/), [desentupimento de vaso sanitário](/servicos/desentupimento-de-vaso-sanitario/) e [desentupimento de esgoto](/servicos/desentupimento-de-esgoto/), 24 horas por dia, todos os dias. Para comércio de alimentação, o atendimento pode ser combinado para fora do horário de pico, de modo a não parar o funcionamento da casa.
-    - type: text
+  - type: text
     heading: Problemas mais comuns no Batel
     body: |
       - **Caixa de gordura de restaurante e bar.** É o chamado comercial típico do bairro: gordura acumulada trava a pia da cozinha, gera mau cheiro e pode fazer a água voltar no meio do serviço. A limpeza da caixa e do ramal resolve o ponto e evita repetição em poucos dias.
@@ -59,7 +59,7 @@ blocks:
         answer: Pelo WhatsApp, informando endereço, ponto entupido e, se for comércio, o horário em que o local pode receber a equipe.
   - type: cta
     heading: Entupiu no Batel?
-    body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.''
+    body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.'
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
   - type: gallery
