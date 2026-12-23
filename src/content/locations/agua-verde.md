@@ -65,10 +65,6 @@ blocks:
 - type: gallery
   heading: Serviços reais
   images:
-      - src: ../../assets/uploads/galeria/tecnico-escavacao-vala-esgoto.jpg
-        alt: "Técnico da Desentupidora Central em serviço de esgoto em Água Verde, Curitiba"
-      - src: ../../assets/uploads/galeria/desentupimento-maquina-esgoto.jpg
-        alt: "Técnico da Desentupidora Central com máquina profissional em serviço de desentupimento em Água Verde, Curitiba"
-      - src: ../../assets/uploads/galeria/vala-tubulacao.jpg
-        alt: "Vala com tubulação nova em serviço de esgoto em Água Verde, Curitiba"
+    - src: ../../assets/uploads/galeria/tecnico-vala-vista-ampla.jpg
+      alt: "Técnico trabalhando dentro de vala de esgoto"
 ---
