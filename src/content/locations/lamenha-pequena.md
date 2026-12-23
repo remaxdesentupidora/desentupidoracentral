@@ -62,4 +62,13 @@ blocks:
     body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
+  - type: gallery
+    heading: Serviços reais
+    images:
+      - src: ../../assets/uploads/galeria/sumidouro-sob-deck.jpg
+        alt: Sumidouro instalado sob deck na Lamenha Pequena, Curitiba
+      - src: ../../assets/uploads/galeria/tecnico-cavando-chapeu.jpg
+        alt: Técnico cavando vala durante serviço de desentupimento na Lamenha Pequena, Curitiba
+      - src: ../../assets/uploads/galeria/vala-profunda-tubo-pvc.jpg
+        alt: Vala profunda com tubo de PVC durante obra na Lamenha Pequena, Curitiba
 ---

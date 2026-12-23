@@ -62,4 +62,13 @@ blocks:
     body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
+  - type: gallery
+    heading: Serviços reais
+    images:
+      - src: ../../assets/uploads/galeria/detalhe-vara-buraco.jpg
+        alt: Vara de desentupimento em buraco durante serviço no Jardim Botânico, Curitiba
+      - src: ../../assets/uploads/galeria/escavacao-tubulacao.jpg
+        alt: Escavação para acesso à tubulação de esgoto no Jardim Botânico, Curitiba
+      - src: ../../assets/uploads/galeria/vala-tubulacao-pvc.jpg
+        alt: Vala com tubulação de PVC instalada no Jardim Botânico, Curitiba
 ---
