@@ -60,7 +60,7 @@ blocks:
         alt: "Vala de esgoto exposta com caixa e válvula durante manutenção"
       - src: ../../assets/uploads/galeria/tecnico-cavando-chapeu.jpg
         alt: "Técnico cavando vala para rede de esgoto"
-      - type: cta
+  - type: cta
     heading: Problema no esgoto?
     body: Fale com a gente pelo WhatsApp.
     buttonLabel: Chamar no WhatsApp
