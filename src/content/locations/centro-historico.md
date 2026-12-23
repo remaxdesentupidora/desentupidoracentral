@@ -61,4 +61,13 @@ blocks:
     body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
+  - type: gallery
+    heading: Serviços reais
+    images:
+      - src: ../../assets/uploads/galeria/caixa-inspecao-calcamento.jpg
+        alt: Caixa de inspeção no calçamento no Centro Histórico, Curitiba
+      - src: ../../assets/uploads/galeria/detalhe-tecnico-vara.jpg
+        alt: Detalhe técnico de vara de desentupimento no Centro Histórico, Curitiba
+      - src: ../../assets/uploads/galeria/succao-bueiro-mangueira.jpg
+        alt: Sucção de bueiro com mangueira no Centro Histórico, Curitiba
 ---

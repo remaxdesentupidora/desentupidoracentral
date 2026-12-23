@@ -62,4 +62,13 @@ blocks:
     body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
+  - type: gallery
+    heading: Serviços reais
+    images:
+      - src: ../../assets/uploads/galeria/esgotamento-area-alagada.jpg
+        alt: Esgotamento de área alagada no Uberaba, Curitiba
+      - src: ../../assets/uploads/galeria/sumidouro-aneis-concreto.jpg
+        alt: Sumidouro com anéis de concreto no Uberaba, Curitiba
+      - src: ../../assets/uploads/galeria/tecnico-vala-vista-ampla.jpg
+        alt: Técnico em vala de esgoto com vista ampla no Uberaba, Curitiba
 ---

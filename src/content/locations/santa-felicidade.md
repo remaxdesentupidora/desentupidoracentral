@@ -62,4 +62,13 @@ blocks:
     body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
+  - type: gallery
+    heading: Serviços reais
+    images:
+      - src: ../../assets/uploads/galeria/caixa-esgoto-agua-turva.jpg
+        alt: Caixa de esgoto com água turva em Santa Felicidade, Curitiba
+      - src: ../../assets/uploads/galeria/fossa-sumidouro-instalado.jpg
+        alt: Fossa e sumidouro instalados em Santa Felicidade, Curitiba
+      - src: ../../assets/uploads/galeria/tecnico-escavacao-vala-esgoto.jpg
+        alt: Técnico em escavação de vala de esgoto em Santa Felicidade, Curitiba
 ---
