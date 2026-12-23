@@ -62,4 +62,13 @@ blocks:
     body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
+  - type: gallery
+    heading: Serviços reais
+    images:
+      - src: ../../assets/uploads/galeria/abertura-canal-parede.jpg
+        alt: Abertura de canal na parede durante desentupimento no São Braz, Curitiba
+      - src: ../../assets/uploads/galeria/caminhao-limpa-fossa.jpg
+        alt: Caminhão limpa-fossa em atendimento no São Braz, Curitiba
+      - src: ../../assets/uploads/galeria/escavacao-gramado.jpg
+        alt: Escavação no gramado para reparo de esgoto no São Braz, Curitiba
 ---

@@ -62,4 +62,13 @@ blocks:
     body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
+  - type: gallery
+    heading: Serviços reais
+    images:
+      - src: ../../assets/uploads/galeria/vala-tubulacao-pvc.jpg
+        alt: Vala com tubulação de PVC na Vila Izabel, Curitiba
+      - src: ../../assets/uploads/galeria/caixa-esgoto-agua-turva.jpg
+        alt: Caixa de esgoto com água turva em inspeção na Vila Izabel, Curitiba
+      - src: ../../assets/uploads/galeria/escavacao-panoramica.jpg
+        alt: Vista panorâmica de escavação na Vila Izabel, Curitiba
 ---

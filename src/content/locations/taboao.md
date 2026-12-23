@@ -62,4 +62,13 @@ blocks:
     body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
+  - type: gallery
+    heading: Serviços reais
+    images:
+      - src: ../../assets/uploads/galeria/detalhe-vara-buraco.jpg
+        alt: Vara de desentupimento em buraco no Taboão, Curitiba
+      - src: ../../assets/uploads/galeria/succao-bueiro-mangueira.jpg
+        alt: Sucção em bueiro com mangueira no Taboão, Curitiba
+      - src: ../../assets/uploads/galeria/vala-tubo-pvc-muro.jpg
+        alt: Vala com tubo de PVC junto ao muro no Taboão, Curitiba
 ---

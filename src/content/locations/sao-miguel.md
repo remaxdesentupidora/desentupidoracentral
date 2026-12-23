@@ -62,4 +62,13 @@ blocks:
     body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
+  - type: gallery
+    heading: Serviços reais
+    images:
+      - src: ../../assets/uploads/galeria/desentupimento-maquina-ralo.jpg
+        alt: Desentupimento com máquina em ralo no São Miguel, Curitiba
+      - src: ../../assets/uploads/galeria/escavacao-tubulacao.jpg
+        alt: Escavação de tubulação de esgoto no São Miguel, Curitiba
+      - src: ../../assets/uploads/galeria/sumidouro-sob-deck.jpg
+        alt: Sumidouro instalado sob deck no São Miguel, Curitiba
 ---
