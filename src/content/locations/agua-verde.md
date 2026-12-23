@@ -67,8 +67,8 @@ blocks:
     images:
       - src: ../../assets/uploads/galeria/tecnico-escavacao-vala-esgoto.jpg
         alt: Técnico em escavação de vala de esgoto em Água Verde, Curitiba
-      - src: ../../assets/uploads/galeria/desentupimento-maquina-esgoto.jpg
+      - src: ../../assets/uploads/galeria/desentupimento-maquina-ralo.jpg
         alt: Máquina de desentupimento em serviço de esgoto em Água Verde, Curitiba
-      - src: ../../assets/uploads/galeria/vala-tubulacao.jpg
+      - src: ../../assets/uploads/galeria/vala-tubulacao-pvc.jpg
         alt: Vala com tubulação de esgoto em Água Verde, Curitiba
 ---

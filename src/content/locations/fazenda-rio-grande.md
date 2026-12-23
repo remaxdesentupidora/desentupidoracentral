@@ -66,10 +66,10 @@ blocks:
 - type: gallery
   heading: Serviços reais
   images:
-    - src: ../../assets/uploads/galeria/caixa-esgoto-enterrada.jpg
+    - src: ../../assets/uploads/galeria/caixa-esgoto-agua-turva.jpg
       alt: Caixa de esgoto enterrada em serviço em Fazenda Rio Grande, PR
-    - src: ../../assets/uploads/galeria/tecnico-cavando-vala-esgoto.jpg
+    - src: ../../assets/uploads/galeria/tecnico-cavando-vala.jpg
       alt: Técnico da Desentupidora Central cavando vala para desentupimento de esgoto em Fazenda Rio Grande, PR
-    - src: ../../assets/uploads/galeria/desentupimento-maquina-esgoto.jpg
+    - src: ../../assets/uploads/galeria/desentupimento-maquina-ralo.jpg
       alt: Técnico da Desentupidora Central com máquina profissional em serviço de desentupimento em Fazenda Rio Grande, PR
 ---

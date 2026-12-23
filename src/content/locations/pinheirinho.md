@@ -65,10 +65,10 @@ blocks:
   - type: gallery
     heading: Serviços reais
     images:
-      - src: ../../assets/uploads/galeria/succao-bueiro-caminhao.jpg
+      - src: ../../assets/uploads/galeria/succao-bueiro-mangueira.jpg
         alt: Sucção de bueiro com caminhão em serviço no Pinheirinho, Curitiba
       - src: ../../assets/uploads/galeria/tecnico-vala-visto-cima.jpg
         alt: Técnico da Desentupidora Central em vala de esgoto no Pinheirinho, Curitiba
-      - src: ../../assets/uploads/galeria/vala-tubo-muro.jpg
+      - src: ../../assets/uploads/galeria/vala-tubo-pvc-muro.jpg
         alt: Vala com tubo junto ao muro em serviço no Pinheirinho, Curitiba
 ---

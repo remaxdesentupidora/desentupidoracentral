@@ -66,8 +66,8 @@ blocks:
     images:
       - src: ../../assets/uploads/galeria/sumidouro-sob-deck.jpg
         alt: Sumidouro sob deck em serviço em Campo Largo, PR
-      - src: ../../assets/uploads/galeria/caminhao-hidrojateamento-bueiro.jpg
-        alt: Caminhão de hidrojateamento em serviço de desentupimento de bueiro em Campo Largo, PR
-      - src: ../../assets/uploads/galeria/fossa-sumidouro-terreno.jpg
+      - src: ../../assets/uploads/galeria/caminhao-limpa-fossa.jpg
+        alt: Caminhão limpa-fossa da Desentupidora Central em Campo Largo, PR
+      - src: ../../assets/uploads/galeria/fossa-sumidouro-instalado.jpg
         alt: Fossa e sumidouro em terreno durante serviço em Campo Largo, PR
 ---

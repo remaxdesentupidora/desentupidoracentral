@@ -65,9 +65,9 @@ blocks:
   - type: gallery
     heading: Serviços reais
     images:
-      - src: ../../assets/uploads/galeria/escavacao-tubulacao-enterrada.jpg
+      - src: ../../assets/uploads/galeria/escavacao-tubulacao.jpg
         alt: Escavação de tubulação enterrada em serviço de esgoto no Portão, Curitiba
-      - src: ../../assets/uploads/galeria/tecnico-escavacao.jpg
+      - src: ../../assets/uploads/galeria/tecnico-escavacao-vala-esgoto.jpg
         alt: Técnico da Desentupidora Central em escavação no Portão, Curitiba
       - src: ../../assets/uploads/galeria/sumidouro-aneis-concreto.jpg
         alt: Sumidouro com anéis de concreto em serviço no Portão, Curitiba

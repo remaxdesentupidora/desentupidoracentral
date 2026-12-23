@@ -65,10 +65,10 @@ blocks:
   - type: gallery
     heading: Serviços reais
     images:
-      - src: ../../assets/uploads/galeria/tecnico-cavando-vala-esgoto.jpg
+      - src: ../../assets/uploads/galeria/tecnico-cavando-vala.jpg
         alt: Técnico cavando vala de esgoto no Batel, Curitiba
-      - src: ../../assets/uploads/galeria/caminhao-hidrojateamento-bueiro.jpg
-        alt: Caminhão de hidrojateamento em bueiro no Batel, Curitiba
-      - src: ../../assets/uploads/galeria/caixa-inspecao-esgoto.jpg
+      - src: ../../assets/uploads/galeria/caminhao-limpa-fossa.jpg
+        alt: Caminhão limpa-fossa da Desentupidora Central no Batel, Curitiba
+      - src: ../../assets/uploads/galeria/caixa-inspecao-calcamento.jpg
         alt: Caixa de inspeção de esgoto em serviço no Batel, Curitiba
 ---

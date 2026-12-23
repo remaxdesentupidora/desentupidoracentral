@@ -65,10 +65,10 @@ blocks:
   - type: gallery
     heading: Serviços reais
     images:
-      - src: ../../assets/uploads/galeria/fossa-sumidouro-terreno.jpg
+      - src: ../../assets/uploads/galeria/fossa-sumidouro-instalado.jpg
         alt: Fossa e sumidouro em terreno durante serviço no Sítio Cercado, Curitiba
-      - src: ../../assets/uploads/galeria/vala-caixa-gordura.jpg
+      - src: ../../assets/uploads/galeria/vala-caixa-valvula.jpg
         alt: Vala com caixa de gordura em serviço no Sítio Cercado, Curitiba
-      - src: ../../assets/uploads/galeria/tecnico-cavando-chapeu-vala.jpg
+      - src: ../../assets/uploads/galeria/tecnico-cavando-chapeu.jpg
         alt: Técnico da Desentupidora Central cavando vala no Sítio Cercado, Curitiba
 ---

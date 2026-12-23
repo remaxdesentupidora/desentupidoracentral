@@ -65,10 +65,10 @@ blocks:
   - type: gallery
     heading: Serviços reais
     images:
-      - src: ../../assets/uploads/galeria/escavacao-gramado-tubulacao.jpg
+      - src: ../../assets/uploads/galeria/escavacao-gramado.jpg
         alt: Escavação em gramado para troca de tubulação no Boqueirão, Curitiba
       - src: ../../assets/uploads/galeria/detalhe-tecnico-vara.jpg
         alt: Detalhe de técnico com vara profissional em serviço de desentupimento no Boqueirão, Curitiba
-      - src: ../../assets/uploads/galeria/caixa-gordura-enterrada.jpg
+      - src: ../../assets/uploads/galeria/caixa-de-gordura-aberta.jpg
         alt: Caixa de gordura enterrada em serviço no Boqueirão, Curitiba
 ---
