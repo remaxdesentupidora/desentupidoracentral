@@ -62,4 +62,13 @@ blocks:
     body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
+  - type: gallery
+    heading: Serviços reais
+    images:
+      - src: ../../assets/uploads/galeria/abertura-canal-parede.jpg
+        alt: Abertura de canal na parede durante desentupimento no Bacacheri, Curitiba
+      - src: ../../assets/uploads/galeria/caixa-de-gordura-aberta.jpg
+        alt: Caixa de gordura aberta para limpeza no Bacacheri, Curitiba
+      - src: ../../assets/uploads/galeria/caixa-esgoto-agua-turva.jpg
+        alt: Caixa de esgoto com água turva em inspeção no Bacacheri, Curitiba
 ---

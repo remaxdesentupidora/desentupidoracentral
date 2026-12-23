@@ -62,4 +62,13 @@ blocks:
     body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
+  - type: gallery
+    heading: Serviços reais
+    images:
+      - src: ../../assets/uploads/galeria/detalhe-tecnico-vara.jpg
+        alt: Detalhe técnico de vara de desentupimento no Ahú, Curitiba
+      - src: ../../assets/uploads/galeria/detalhe-vara-buraco.jpg
+        alt: Vara de desentupimento em buraco no Ahú, Curitiba
+      - src: ../../assets/uploads/galeria/escavacao-gramado.jpg
+        alt: Escavação em gramado para reparo de esgoto no Ahú, Curitiba
 ---

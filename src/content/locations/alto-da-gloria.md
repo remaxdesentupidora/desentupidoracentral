@@ -62,4 +62,13 @@ blocks:
     body: Chame no WhatsApp com o endereço e o que está entupido. Atendimento 24 horas, todos os dias.
     buttonLabel: Chamar no WhatsApp
     buttonHref: /whatsapp
+  - type: gallery
+    heading: Serviços reais
+    images:
+      - src: ../../assets/uploads/galeria/escavacao-panoramica.jpg
+        alt: Escavação panorâmica em obra de esgoto no Alto da Glória, Curitiba
+      - src: ../../assets/uploads/galeria/escavacao-tubulacao.jpg
+        alt: Escavação de tubulação de esgoto no Alto da Glória, Curitiba
+      - src: ../../assets/uploads/galeria/esgotamento-area-alagada.jpg
+        alt: Esgotamento de área alagada no Alto da Glória, Curitiba
 ---
