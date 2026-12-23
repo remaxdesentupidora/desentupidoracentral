@@ -13,7 +13,7 @@ tags:
   - manutenção preventiva
   - esgoto
 relatedServiceSlug: desentupimento-de-esgoto
-publishedDate: 2026-09-14
+publishedDate: 2026-10-20
 ---
 
 A maioria dos entupimentos de esgoto não acontece de uma hora para outra. Eles costumam ser resultado de um acúmulo gradual — gordura, resíduos sólidos, raízes de árvores próximas à tubulação ou sedimentos que vão se depositando ao longo dos anos. Por isso, boa parte desses problemas pode ser evitada com alguns cuidados simples.
