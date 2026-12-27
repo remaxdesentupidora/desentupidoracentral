@@ -3,7 +3,6 @@ import { getEntry } from 'astro:content';
 import { buildWhatsAppUrl, whatsappMessageForPath } from '../lib/whatsapp';
 
 const settings = await getEntry('siteSettings', 'default');
-
 const siteName = settings?.data.siteName ?? '';
 const organization = settings?.data.organization;
 const organizationName = organization?.legalName ?? siteName;
@@ -35,103 +34,85 @@ const gtmAtivo = /^GTM-[A-Z0-9]+$/i.test((import.meta.env.PUBLIC_GTM_ID ?? '').t
           </p>
         ) : null
       }
+      <p>
+        <a href="https://www.facebook.com/profile.php?id=100075488006384" target="_blank" rel="noopener noreferrer">Facebook</a>
+        {' · '}
+        <a href="https://www.youtube.com/@desentupidoracentralcuritiba" target="_blank" rel="noopener noreferrer">YouTube</a>
+      </p>
     </section>
 
-    <nav class="site-footer__nav" aria-labelledby="footer-nav-heading">
-      <h2 id="footer-nav-heading">Navegação</h2>
-      <ul>
-        <li><a href="/servicos/">Serviços</a></li>
-        <li><a href="/locais/">Áreas atendidas</a></li>
-        <li><a href="/blog/">Blog</a></li>
-        <li><a href="/privacidade/">Privacidade</a></li>
-        {
-          gtmAtivo ? (
-            <li>
-              <button type="button" class="site-footer__cookies" data-reabrir-consentimento>
-                Preferências de cookies
-              </button>
-            </li>
-          ) : null
-        }
-      </ul>
+    <nav class="site-footer__nav" aria-label="Navegação do rodapé">
+      <a href="/">Início</a>
+      <a href="/servicos/">Serviços</a>
+      <a href="/locais/">Locais atendidos</a>
+      <a href="/avaliacoes/">Avaliações</a>
+      <a href="/sobre/">Sobre</a>
+      <a href="/contato/">Contato</a>
+      <a href="/faq/">Dúvidas frequentes</a>
+      <a href="/politica-de-privacidade/">Política de Privacidade</a>
     </nav>
   </div>
-  <p class="site-footer__copy">© {year} {organizationName} · <a href="https://decolaseo.com.br/" rel="noopener">Desenvolvido por Decola SEO</a></p>
+
+  <p class="site-footer__copy">
+    © {year} {organizationName}. Todos os direitos reservados. · Desenvolvido por{' '}
+    <a href="https://decolaseo.com.br/" target="_blank" rel="noopener noreferrer">Decola SEO</a>
+  </p>
 </footer>
+
+{
+  gtmAtivo && (
+    <script is:inline>
+      document.querySelectorAll('[data-cta-origem]').forEach((el) => {
+        el.addEventListener('click', () => {
+          window.dataLayer = window.dataLayer || [];
+          window.dataLayer.push({
+            event: 'cta_click',
+            cta_origem: el.dataset.ctaOrigem || '',
+            cta_destino: el.getAttribute('href') || '',
+            cta_texto: (el.textContent || '').trim(),
+          });
+        });
+      });
+    </script>
+  )
+}
 
 <style>
   .site-footer {
-    margin-top: var(--space-6);
-    padding: var(--space-5) var(--space-4) var(--space-6);
-    border-top: 1px solid color-mix(in srgb, var(--color-text) 12%, transparent);
-    background: color-mix(in srgb, var(--color-text) 4%, var(--color-background));
+    border-top: 1px solid #dbe4f0;
+    background: #f8fafc;
+    padding: 2rem 1rem;
+    margin-top: 3rem;
+    text-align: center;
+    font-family: inherit;
   }
 
   .site-footer__inner {
-    display: grid;
-    gap: var(--space-5);
-    max-width: 72rem;
+    max-width: 880px;
     margin: 0 auto;
   }
 
-  @media (min-width: 768px) {
-    .site-footer__inner {
-      grid-template-columns: minmax(12rem, 1fr) minmax(14rem, 1fr);
-      align-items: start;
-    }
-  }
-
-  .site-footer h2 {
-    font-family: var(--font-secondary);
-    font-size: 1.125rem;
-    margin-bottom: var(--space-2);
-    letter-spacing: var(--heading-letter-spacing);
-    color: var(--color-primary);
-  }
-
-  .site-footer a {
-    color: var(--color-primary);
-    text-decoration: none;
-  }
-
-  .site-footer a:hover,
-  .site-footer a:focus-visible {
-    color: var(--color-accent);
-    text-decoration: underline;
+  .site-footer__org h2 {
+    font-size: 1.1rem;
+    margin: 0 0 0.5rem;
   }
 
   .site-footer__org p {
-    margin-top: var(--space-1);
+    margin: 0.3rem 0;
   }
 
-  .site-footer__nav ul {
-    display: grid;
-    gap: var(--space-1);
-    list-style: none;
-    padding: 0;
-  }
-
-  .site-footer__cookies {
-    padding: 0;
-    border: 0;
-    background: none;
-    font: inherit;
-    color: var(--color-primary);
-    cursor: pointer;
-  }
-
-  .site-footer__cookies:hover,
-  .site-footer__cookies:focus-visible {
-    color: var(--color-accent);
-    text-decoration: underline;
+  .site-footer__nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+    justify-content: center;
+    margin-top: 1rem;
   }
 
   .site-footer__copy {
-    max-width: 72rem;
-    margin: var(--space-5) auto 0;
-    padding-top: var(--space-3);
-    border-top: 1px solid color-mix(in srgb, var(--color-text) 10%, transparent);
-    color: var(--color-secondary);
-    font-size: 0.875rem;
+    margin: 1.5rem auto 0;
+    max-width: 880px;
+    font-size: 0.9rem;
+    color: #475569;
   }
 </style>
