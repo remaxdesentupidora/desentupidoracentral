@@ -54,6 +54,10 @@ blocks:
   - type: gallery
     heading: Serviços reais
     images:
+      - src: ../../assets/uploads/galeria/caminhao-combinado-limpa-fossa.jpg
+        alt: "Caminhão combinado de limpa fossa e hidrojateamento"
+      - src: ../../assets/uploads/galeria/caminhao-limpa-fossa-rua.jpg
+        alt: "Caminhão de limpa fossa em atendimento"
       - src: ../../assets/uploads/galeria/tecnico-vala-vista-ampla.jpg
         alt: "Técnico trabalhando dentro de vala de esgoto"
       - src: ../../assets/uploads/galeria/tecnico-vala-visto-cima.jpg
