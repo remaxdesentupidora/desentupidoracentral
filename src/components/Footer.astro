@@ -90,7 +90,7 @@ const gtmAtivo = /^GTM-[A-Z0-9]+$/i.test((import.meta.env.PUBLIC_GTM_ID ?? '').t
     font-family: var(--font-secondary);
     font-size: 1.125rem;
     margin-bottom: var(--space-2);
-    letter-spacing: var(--letter-spacing-heading);
+    letter-spacing: var(--heading-letter-spacing);
     color: var(--color-primary);
   }
 
@@ -121,6 +121,7 @@ const gtmAtivo = /^GTM-[A-Z0-9]+$/i.test((import.meta.env.PUBLIC_GTM_ID ?? '').t
     border: 0;
     background: none;
     font: inherit;
+    color: var(--color-primary);
     cursor: pointer;
   }
 
