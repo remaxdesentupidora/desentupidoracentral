@@ -56,6 +56,8 @@ blocks:
   - type: gallery
     heading: Serviços reais
     images:
+      - src: ../../assets/uploads/galeria/caminhao-hidrojateamento-equipe.jpg
+        alt: "Caminhão de hidrojateamento e limpa fossa com equipe trabalhando em bueiro na rua"    
       - src: ../../assets/uploads/galeria/vala-tubo-pvc-muro.jpg
         alt: "Vala com tubo de PVC de esgoto ao longo de muro"
       - src: ../../assets/uploads/galeria/vala-profunda-tubo-pvc.jpg
