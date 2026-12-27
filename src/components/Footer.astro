@@ -3,6 +3,7 @@ import { getEntry } from 'astro:content';
 import { buildWhatsAppUrl, whatsappMessageForPath } from '../lib/whatsapp';
 
 const settings = await getEntry('siteSettings', 'default');
+
 const siteName = settings?.data.siteName ?? '';
 const organization = settings?.data.organization;
 const organizationName = organization?.legalName ?? siteName;
@@ -42,21 +43,53 @@ const gtmAtivo = /^GTM-[A-Z0-9]+$/i.test((import.meta.env.PUBLIC_GTM_ID ?? '').t
     </section>
 
     <nav class="site-footer__nav" aria-label="Navegação do rodapé">
-      <a href="/">Início</a>
-      <a href="/servicos/">Serviços</a>
-      <a href="/locais/">Locais atendidos</a>
-      <a href="/avaliacoes/">Avaliações</a>
-      <a href="/sobre/">Sobre</a>
-      <a href="/contato/">Contato</a>
-      <a href="/faq/">Dúvidas frequentes</a>
-      <a href="/politica-de-privacidade/">Política de Privacidade</a>
+      <div class="site-footer__nav-group">
+        <h3 class="site-footer__nav-heading">Serviços</h3>
+        <ul>
+          <li><a href="/servicos/desentupimento-de-esgoto/">Desentupimento de esgoto</a></li>
+          <li><a href="/servicos/desentupimento-de-pia/">Desentupimento de pia</a></li>
+          <li><a href="/servicos/desentupimento-de-vaso-sanitario/">Desentupimento de vaso sanitário</a></li>
+          <li><a href="/servicos/limpeza-de-caixa-de-gordura/">Limpeza de caixa de gordura</a></li>
+          <li><a href="/servicos/limpeza-de-fossa/">Limpeza de fossa</a></li>
+          <li><a href="/servicos/hidrojateamento/">Hidrojateamento</a></li>
+        </ul>
+      </div>
+
+      <div class="site-footer__nav-group">
+        <h3 class="site-footer__nav-heading">Áreas</h3>
+        <ul>
+          <li><a href="/locais/curitiba/">Desentupidora em Curitiba</a></li>
+          <li><a href="/locais/sao-jose-dos-pinhais/">Desentupidora em São José dos Pinhais</a></li>
+          <li><a href="/locais/colombo/">Desentupidora em Colombo</a></li>
+          <li><a href="/locais/pinhais/">Desentupidora em Pinhais</a></li>
+          <li><a href="/locais/araucaria/">Desentupidora em Araucária</a></li>
+          <li><a href="/locais/fazenda-rio-grande/">Desentupidora em Fazenda Rio Grande</a></li>
+        </ul>
+      </div>
+
+      <div class="site-footer__nav-group">
+        <h3 class="site-footer__nav-heading">Blog</h3>
+        <ul>
+          <li><a href="/blog/">Blog</a></li>
+          <li><a href="/blog/como-desentupir-pia/">Como desentupir pia</a></li>
+          <li><a href="/blog/como-desentupir-vaso-sanitario/">Como desentupir vaso sanitário</a></li>
+          <li><a href="/blog/quando-chamar-desentupidora/">Quando chamar uma desentupidora</a></li>
+        </ul>
+      </div>
+
+      <div class="site-footer__nav-group">
+        <h3 class="site-footer__nav-heading">Privacidade</h3>
+        <ul>
+          <li><a href="/politica-de-privacidade/">Política de Privacidade</a></li>
+          <li>
+            <button class="site-footer__cookies-btn" data-open-preferences>Preferências de cookies</button>
+          </li>
+        </ul>
+      </div>
     </nav>
   </div>
 
-  <p class="site-footer__copy">
-    © {year} {organizationName}. Todos os direitos reservados. · Desenvolvido por{' '}
-    <a href="https://decolaseo.com.br/" target="_blank" rel="noopener noreferrer">Decola SEO</a>
-  </p>
+  <p class="site-footer__copy">© {year} {organizationName} · <a href="https://decolaseo.com.br/" rel="noopener">Desenvolvido por Decola SEO</a></p>
 </footer>
 
 {
@@ -79,40 +112,97 @@ const gtmAtivo = /^GTM-[A-Z0-9]+$/i.test((import.meta.env.PUBLIC_GTM_ID ?? '').t
 
 <style>
   .site-footer {
-    border-top: 1px solid #dbe4f0;
-    background: #f8fafc;
-    padding: 2rem 1rem;
-    margin-top: 3rem;
-    text-align: center;
-    font-family: inherit;
+    background: var(--color-surface);
+    border-top: 1px solid var(--color-border);
+    padding: var(--space-4) var(--space-3);
+    font-size: var(--font-size-base);
+    margin-top: var(--space-5);
   }
 
   .site-footer__inner {
-    max-width: 880px;
+    max-width: var(--max-width);
     margin: 0 auto;
   }
 
+  .site-footer__org {
+    padding: var(--space-2) 0;
+    border-bottom: 1px solid var(--color-border);
+  }
+
   .site-footer__org h2 {
-    font-size: 1.1rem;
-    margin: 0 0 0.5rem;
+    font-size: 1.25rem;
+    margin-bottom: var(--space-1);
   }
 
   .site-footer__org p {
-    margin: 0.3rem 0;
+    margin: 0;
+    color: var(--color-muted);
   }
 
   .site-footer__nav {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.5rem 1rem;
-    justify-content: center;
-    margin-top: 1rem;
+    display: grid;
+    gap: var(--space-4);
+    padding: var(--space-4) 0;
+  }
+
+  @media (min-width: 640px) {
+    .site-footer__nav {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (min-width: 960px) {
+    .site-footer__nav {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+
+  .site-footer__nav-heading {
+    font-size: 1rem;
+    margin-bottom: var(--space-2);
+    font-weight: 600;
+  }
+
+  .site-footer__nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: var(--space-1);
+  }
+
+  .site-footer__nav a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .site-footer__nav a:hover,
+  .site-footer__nav a:focus-visible {
+    color: var(--color-primary);
+    text-decoration: underline;
+  }
+
+  .site-footer__cookies-btn {
+    background: none;
+    border: none;
+    padding: 0;
+    color: inherit;
+    text-decoration: none;
+    cursor: pointer;
+    text-align: left;
+  }
+
+  .site-footer__cookies-btn:hover,
+  .site-footer__cookies-btn:focus-visible {
+    color: var(--color-primary);
+    text-decoration: underline;
   }
 
   .site-footer__copy {
-    margin: 1.5rem auto 0;
-    max-width: 880px;
-    font-size: 0.9rem;
-    color: #475569;
+    font-size: var(--font-size-sm);
+    color: color-mix(in srgb, var(--color-muted) 80%, transparent);
+    text-align: center;
+    margin: 0;
+    padding: var(--space-2) 0;
   }
 </style>
