@@ -98,7 +98,7 @@ blocks:
     images:
       - src: ../../assets/uploads/galeria/video-inspecao-camera-cano.jpg
         alt: Vídeo inspeção de tubulação com câmera e monitor mostrando o interior do cano
-    - src: ../../assets/uploads/galeria/caixa-inspecao-calcamento.jpg
+      - src: ../../assets/uploads/galeria/caixa-inspecao-calcamento.jpg
         alt: Caixa de inspeção em calçamento, ponto de acesso para vídeo inspeção de tubulação
       - src: ../../assets/uploads/galeria/caixa-esgoto-agua-turva.jpg
         alt: Caixa de esgoto aberta durante inspeção da rede
