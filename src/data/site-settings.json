@@ -28,13 +28,25 @@
         600
       ]
     },
-    "socialLinks": [],
+    "socialLinks": [
+      {
+        "platform": "Facebook",
+        "url": "https://www.facebook.com/profile.php?id=100075488006384"
+      },
+      {
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/@desentupidoracentralcuritiba"
+      }
+    ],
     "theme": "modern",
     "organization": {
       "name": "Desentupidora Central",
       "legalName": "Desentupidora Central",
       "logo": "https://desentupidoracentral.com.br/uploads/logo.svg",
-      "sameAs": [],
+      "sameAs": [
+        "https://www.facebook.com/profile.php?id=100075488006384",
+        "https://www.youtube.com/@desentupidoracentralcuritiba"
+      ],
       "telephone": "+55 41 98811-9944",
       "whatsappNumber": "5541988119944",
       "areaServed": [
@@ -53,7 +65,19 @@
         "Quatro Barras",
         "Quitandinha",
         "São José dos Pinhais",
-        "Tijucas do Sul"
+        "Tijucas do Sul",
+        "Balsa Nova",
+        "Rio Branco do Sul",
+        "Bocaiúva do Sul",
+        "Agudos do Sul",
+        "Lapa",
+        "Cerro Azul",
+        "Doutor Ulysses",
+        "Adrianópolis",
+        "Campo do Tenente",
+        "Piên",
+        "Rio Negro",
+        "Tunas do Paraná"
       ]
     }
   }
