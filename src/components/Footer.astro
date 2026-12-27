@@ -42,167 +42,100 @@ const gtmAtivo = /^GTM-[A-Z0-9]+$/i.test((import.meta.env.PUBLIC_GTM_ID ?? '').t
       </p>
     </section>
 
-    <nav class="site-footer__nav" aria-label="Navegação do rodapé">
-      <div class="site-footer__nav-group">
-        <h3 class="site-footer__nav-heading">Serviços</h3>
-        <ul>
-          <li><a href="/servicos/desentupimento-de-esgoto/">Desentupimento de esgoto</a></li>
-          <li><a href="/servicos/desentupimento-de-pia/">Desentupimento de pia</a></li>
-          <li><a href="/servicos/desentupimento-de-vaso-sanitario/">Desentupimento de vaso sanitário</a></li>
-          <li><a href="/servicos/limpeza-de-caixa-de-gordura/">Limpeza de caixa de gordura</a></li>
-          <li><a href="/servicos/limpeza-de-fossa/">Limpeza de fossa</a></li>
-          <li><a href="/servicos/hidrojateamento/">Hidrojateamento</a></li>
-        </ul>
-      </div>
-
-      <div class="site-footer__nav-group">
-        <h3 class="site-footer__nav-heading">Áreas</h3>
-        <ul>
-          <li><a href="/locais/curitiba/">Desentupidora em Curitiba</a></li>
-          <li><a href="/locais/sao-jose-dos-pinhais/">Desentupidora em São José dos Pinhais</a></li>
-          <li><a href="/locais/colombo/">Desentupidora em Colombo</a></li>
-          <li><a href="/locais/pinhais/">Desentupidora em Pinhais</a></li>
-          <li><a href="/locais/araucaria/">Desentupidora em Araucária</a></li>
-          <li><a href="/locais/fazenda-rio-grande/">Desentupidora em Fazenda Rio Grande</a></li>
-        </ul>
-      </div>
-
-      <div class="site-footer__nav-group">
-        <h3 class="site-footer__nav-heading">Blog</h3>
-        <ul>
-          <li><a href="/blog/">Blog</a></li>
-          <li><a href="/blog/como-desentupir-pia/">Como desentupir pia</a></li>
-          <li><a href="/blog/como-desentupir-vaso-sanitario/">Como desentupir vaso sanitário</a></li>
-          <li><a href="/blog/quando-chamar-desentupidora/">Quando chamar uma desentupidora</a></li>
-        </ul>
-      </div>
-
-      <div class="site-footer__nav-group">
-        <h3 class="site-footer__nav-heading">Privacidade</h3>
-        <ul>
-          <li><a href="/politica-de-privacidade/">Política de Privacidade</a></li>
-          <li>
-            <button class="site-footer__cookies-btn" data-open-preferences>Preferências de cookies</button>
-          </li>
-        </ul>
-      </div>
+    <nav class="site-footer__nav" aria-labelledby="footer-nav-heading">
+      <h2 id="footer-nav-heading">Navegação</h2>
+      <ul>
+        <li><a href="/servicos/">Serviços</a></li>
+        <li><a href="/locais/">Áreas atendidas</a></li>
+        <li><a href="/blog/">Blog</a></li>
+        <li><a href="/privacidade/">Privacidade</a></li>
+        {
+          gtmAtivo ? (
+            <li>
+              <button type="button" class="site-footer__cookies" data-reabrir-consentimento>
+                Preferências de cookies
+              </button>
+            </li>
+          ) : null
+        }
+      </ul>
     </nav>
   </div>
-
   <p class="site-footer__copy">© {year} {organizationName} · <a href="https://decolaseo.com.br/" rel="noopener">Desenvolvido por Decola SEO</a></p>
 </footer>
 
-{
-  gtmAtivo && (
-    <script is:inline>
-      document.querySelectorAll('[data-cta-origem]').forEach((el) => {
-        el.addEventListener('click', () => {
-          window.dataLayer = window.dataLayer || [];
-          window.dataLayer.push({
-            event: 'cta_click',
-            cta_origem: el.dataset.ctaOrigem || '',
-            cta_destino: el.getAttribute('href') || '',
-            cta_texto: (el.textContent || '').trim(),
-          });
-        });
-      });
-    </script>
-  )
-}
-
 <style>
   .site-footer {
-    background: var(--color-surface);
-    border-top: 1px solid var(--color-border);
-    padding: var(--space-4) var(--space-3);
-    font-size: var(--font-size-base);
-    margin-top: var(--space-5);
+    margin-top: var(--space-6);
+    padding: var(--space-5) var(--space-4) var(--space-6);
+    border-top: 1px solid color-mix(in srgb, var(--color-text) 12%, transparent);
+    background: color-mix(in srgb, var(--color-text) 4%, var(--color-background));
   }
 
   .site-footer__inner {
-    max-width: var(--max-width);
+    display: grid;
+    gap: var(--space-5);
+    max-width: 72rem;
     margin: 0 auto;
   }
 
-  .site-footer__org {
-    padding: var(--space-2) 0;
-    border-bottom: 1px solid var(--color-border);
-  }
-
-  .site-footer__org h2 {
-    font-size: 1.25rem;
-    margin-bottom: var(--space-1);
-  }
-
-  .site-footer__org p {
-    margin: 0;
-    color: var(--color-muted);
-  }
-
-  .site-footer__nav {
-    display: grid;
-    gap: var(--space-4);
-    padding: var(--space-4) 0;
-  }
-
-  @media (min-width: 640px) {
-    .site-footer__nav {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
+  @media (min-width: 768px) {
+    .site-footer__inner {
+      grid-template-columns: minmax(12rem, 1fr) minmax(14rem, 1fr);
+      align-items: start;
     }
   }
 
-  @media (min-width: 960px) {
-    .site-footer__nav {
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-    }
-  }
-
-  .site-footer__nav-heading {
-    font-size: 1rem;
+  .site-footer h2 {
+    font-family: var(--font-secondary);
+    font-size: 1.125rem;
     margin-bottom: var(--space-2);
-    font-weight: 600;
+    letter-spacing: var(--letter-spacing-heading);
+    color: var(--color-primary);
   }
 
-  .site-footer__nav ul {
-    list-style: none;
-    margin: 0;
-    padding: 0;
-    display: grid;
-    gap: var(--space-1);
-  }
-
-  .site-footer__nav a {
-    color: inherit;
+  .site-footer a {
+    color: var(--color-primary);
     text-decoration: none;
   }
 
-  .site-footer__nav a:hover,
-  .site-footer__nav a:focus-visible {
-    color: var(--color-primary);
+  .site-footer a:hover,
+  .site-footer a:focus-visible {
+    color: var(--color-accent);
     text-decoration: underline;
   }
 
-  .site-footer__cookies-btn {
-    background: none;
-    border: none;
-    padding: 0;
-    color: inherit;
-    text-decoration: none;
-    cursor: pointer;
-    text-align: left;
+  .site-footer__org p {
+    margin-top: var(--space-1);
   }
 
-  .site-footer__cookies-btn:hover,
-  .site-footer__cookies-btn:focus-visible {
-    color: var(--color-primary);
+  .site-footer__nav ul {
+    display: grid;
+    gap: var(--space-1);
+    list-style: none;
+    padding: 0;
+  }
+
+  .site-footer__cookies {
+    padding: 0;
+    border: 0;
+    background: none;
+    font: inherit;
+    cursor: pointer;
+  }
+
+  .site-footer__cookies:hover,
+  .site-footer__cookies:focus-visible {
+    color: var(--color-accent);
     text-decoration: underline;
   }
 
   .site-footer__copy {
-    font-size: var(--font-size-sm);
-    color: color-mix(in srgb, var(--color-muted) 80%, transparent);
-    text-align: center;
-    margin: 0;
-    padding: var(--space-2) 0;
+    max-width: 72rem;
+    margin: var(--space-5) auto 0;
+    padding-top: var(--space-3);
+    border-top: 1px solid color-mix(in srgb, var(--color-text) 10%, transparent);
+    color: var(--color-secondary);
+    font-size: 0.875rem;
   }
 </style>
