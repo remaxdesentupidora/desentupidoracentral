@@ -1,11 +1,18 @@
 ---
-title: "Mitos e verdades sobre desentupimento — o que realmente funciona e o que pode piorar"
+title: Mitos e verdades sobre desentupimento — o que realmente funciona e o que pode piorar
 slug: mitos-verdades-desentupimento
-description: "Mitos e verdades sobre desentupimento em Curitiba: o que funciona, o que pode piorar e quando pedir ajuda pelo WhatsApp (41) 98811-9944."
-date: 2026-12-27
-category: Desentupimento
-cover: ../../assets/uploads/blog/manutencao-preventiva-esgoto.jpg
-coverAlt: Tampa de bueiro em rua pavimentada
+seoTitle: Mitos e verdades sobre desentupimento em Curitiba
+metaDescription: Mitos e verdades sobre desentupimento em Curitiba, o que funciona, o que pode piorar e quando pedir ajuda pelo WhatsApp (41) 98811-9944.
+excerpt: Nem todo conselho de desentupimento funciona. Veja mitos e verdades, cuidados seguros e quando pedir ajuda profissional.
+featuredImage:
+  src: ../../assets/uploads/blog/manutencao-preventiva-esgoto.jpg
+  alt: Tampa de bueiro em rua pavimentada
+author: Equipe Desentupidora Central
+tags:
+  - desentupimento
+  - mitos e verdades
+relatedServicesSlug: desentupimento-de-esgoto
+publishedDate: 2026-12-27
 ---
 
 Quando um ralo começa a demorar para escoar, é comum ouvir conselhos de todo tipo: jogar água quente, misturar produtos de limpeza, usar soda cáustica ou empurrar a sujeira com uma ferramenta improvisada. Algumas ideias ajudam em casos simples, mas outras podem danificar a tubulação, aumentar o entupimento ou criar risco para quem está em casa. Este artigo separa **mitos e verdades sobre desentupimento** para você decidir com mais segurança.
