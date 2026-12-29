@@ -15,7 +15,7 @@ import LocationGrid from '../components/blocks/LocationGrid.astro';
 import FeatureBanner from '../components/blocks/FeatureBanner.astro';
 import PageSplit from '../components/PageSplit.astro';
 import { resolveSiteUrl } from '../lib/site-url';
-import { buildBreadcrumbJsonLd } from '../lib/schema-org';
+import { buildBreadcrumbJsonLd, buildLocalBusinessJsonLd } from '../lib/schema-org';
 import { groupContentBlocks } from '../lib/group-content-blocks';
 
 export const getStaticPaths = (async () => {
@@ -49,13 +49,16 @@ const breadcrumbJsonLd = isHome
       ],
       siteUrl,
     );
+    const jsonLd = isHome && settings ? [buildLocalBusinessJsonLd(settings.data)].filter(Boolean) : [];
 ---
 
 <BaseLayout
   title={entry.data.seoTitle}
   description={entry.data.metaDescription}
+
   ogImage={entry.data.ogImage}
   canonicalPath={canonicalPath}
+  jsonLd={jsonLd}
 >
   <SiteNav />
   <main>
