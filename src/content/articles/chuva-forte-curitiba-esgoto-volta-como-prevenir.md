@@ -1,12 +1,20 @@
 ---
-title: "Chuva forte em Curitiba — por que o esgoto volta e como prevenir"
-seoTitle: "Chuva forte em Curitiba — esgoto voltando? Saiba como prevenir | (41) 98811-9944"
+title: Chuva forte em Curitiba — por que o esgoto volta e como prevenir
+slug: chuva-forte-curitiba-esgoto-volta-como-prevenir
+seoTitle: Chuva forte em Curitiba — esgoto voltando? Saiba como prevenir
 metaDescription: "Chuva forte em Curitiba faz o esgoto voltar? Entenda as causas e veja como prevenir. Desentupidora Central, WhatsApp (41) 98811-9944."
 excerpt: "Quando a chuva forte chega a Curitiba, o esgoto pode voltar por ralos e vasos. Entenda por que isso acontece e o que fazer para prevenir o problema em casa."
-featuredImage: "/assets/uploads/blog/sinais-problema-rede-esgoto.jpg"
-author: "Desentupidora Central"
-tags: ["chuva forte", "esgoto", "Curitiba", "prevenção", "retorno de esgoto"]
-relatedServicesSlug: "desentupimento-de-esgoto"
+featuredImage:
+  src: ../../assets/uploads/blog/sinais-problema-rede-esgoto.jpg
+  alt: Tampa de bueiro em rua pavimentada durante chuva forte
+author: Equipe Desentupidora Central
+tags:
+  - chuva forte
+  - esgoto
+  - Curitiba
+  - prevenção
+  - retorno de esgoto
+relatedServicesSlug: desentupimento-de-esgoto
 publishedDate: 2026-12-31
 ---
 
