@@ -5,7 +5,7 @@ seoTitle: "Desentupimento em condomínio: quem resolve? | (41) 98811-9944"
 metaDescription: "Entupiu no condomínio em Curitiba? Saiba quando o problema é do morador e quando é do condomínio, o que fazer e quando chamar a Central 24h: (41) 98811-9944."
 excerpt: "Entupiu no condomínio em Curitiba? Entenda quando o problema é do morador e quando é do condomínio, o que fazer em cada caso e quando chamar a Desentupidora Central 24h."
 featuredImage:
-  src: ../../assets/uploads/blog/condominio-curitiba.jpg
+  src: ../../assets/uploads/blog/desentupimento-em-condominio.jpg
   alt: "Prédio residencial em Curitiba"
   credit: "Foto da biblioteca do site"
 author: Equipe Desentupidora Central
