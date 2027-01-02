@@ -1,0 +1,117 @@
+---
+import { getEntry } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SiteNav from '../components/SiteNav.astro';
+import PageSplit from '../components/PageSplit.astro';
+import { buildBreadcrumbJsonLd } from '../lib/schema-org';
+import { resolveSiteUrl } from '../lib/site-url';
+
+const settings = await getEntry('siteSettings', 'default');
+const siteUrl = resolveSiteUrl(settings?.data.siteUrl);
+const jsonLd = [
+  buildBreadcrumbJsonLd(
+    [
+      { name: 'Início', path: '/' },
+      { name: 'Pedido guiado', path: '/pedido-guiado/' },
+    ],
+    siteUrl,
+  ),
+];
+---
+
+<BaseLayout
+  title="Chamar a desentupidora em 30 segundos — Pedido guiado"
+  description="Responda a 4 perguntas e chame a Desentupidora Central no WhatsApp: atendimento 24 horas em Curitiba e região metropolitana."
+  canonicalPath="/pedido-guiado/"
+  jsonLd={jsonLd}
+>
+  <SiteNav />
+  <main class="pedido-guiado">
+    <PageSplit>
+      <h1>Chamar a desentupidora em 30 segundos — Pedido guiado</h1>
+      <p>
+        Atendimento 24 horas em Curitiba e região metropolitana. Responda às 4 perguntas abaixo
+        e envie direto no WhatsApp. Se preferir, chame direto no{' '}
+        <a href="tel:+5541988119944">(41) 98811-9944</a>.
+      </p>
+      <form class="pedido-form" id="pedido-guiado-form" onsubmit="return false;">
+        <fieldset class="pergunta" data-pergunta="entupiu">
+          <legend>1. O que entupiu?</legend>
+          <div class="opcoes">
+            <button type="button" data-valor="Pia">Pia</button>
+            <button type="button" data-valor="Ralo">Ralo</button>
+            <button type="button" data-valor="Vaso sanitário">Vaso sanitário</button>
+            <button type="button" data-valor="Esgoto">Esgoto</button>
+            <button type="button" data-valor="Fossa ou caixa de gordura">Fossa ou caixa de gordura</button>
+            <button type="button" data-valor="Não sei ao certo">Não sei ao certo</button>
+          </div>
+        </fieldset>
+        <fieldset class="pergunta" data-pergunta="imovel">
+          <legend>2. Que tipo de imóvel?</legend>
+          <div class="opcoes">
+            <button type="button" data-valor="Casa">Casa</button>
+            <button type="button" data-valor="Apartamento">Apartamento / condomínio</button>
+            <button type="button" data-valor="Comércio / restaurante">Comércio / restaurante</button>
+            <button type="button" data-valor="Indústria">Indústria</button>
+          </div>
+        </fieldset>
+        <div class="pergunta">
+          <label for="bairro-cidade"><strong>3. Qual bairro ou cidade?</strong></label>
+          <input id="bairro-cidade" name="bairro-cidade" type="text" placeholder="Ex.: Centro, Curitiba" autocomplete="address-level2" />
+        </div>
+        <fieldset class="pergunta" data-pergunta="urgencia">
+          <legend>4. Qual a urgência?</legend>
+          <div class="opcoes">
+            <button type="button" data-valor="Tá voltando água agora!">Tá voltando água agora!</button>
+            <button type="button" data-valor="Entupido, mas dá pra esperar">Entupido, mas dá pra esperar</button>
+            <button type="button" data-valor="Só quero um orçamento">Só quero um orçamento</button>
+          </div>
+        </fieldset>
+        <a id="enviar-whatsapp" class="botao-whatsapp" href="https://wa.me/5541988119944?text=Ol%C3%A1!%20Vim%20do%20site%20da%20Desentupidora%20Central%20(pedido%20guiado)%20e%20preciso%20de%20ajuda." target="_blank" rel="noopener">Enviar e chamar no WhatsApp</a>
+      </form>
+    </PageSplit>
+  </main>
+</BaseLayout>
+
+<style>
+  .pedido-guiado { max-width: 560px; margin: 0 auto; width: 100%; }
+  .pedido-guiado h1 { font-family: var(--font-secondary); color: var(--color-primary); margin-bottom: var(--space-3); }
+  .pedido-guiado p { margin-bottom: var(--space-3); line-height: 1.65; color: var(--color-text); }
+  .pedido-guiado a { color: var(--color-accent); font-weight: 600; }
+  .pedido-form { display: grid; gap: 1.5rem; }
+  .pergunta { border: 0; padding: 0; margin: 0; }
+  .pergunta legend, .pergunta label { font-weight: 700; margin-bottom: 0.6rem; display: block; }
+  .opcoes { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+  .opcoes button { border: 1px solid #9aa5b1; border-radius: 999px; background: #fff; padding: 0.55rem 1rem; cursor: pointer; font: inherit; }
+  .opcoes button.sel { background: #dcf8e7; border-color: #25d366; font-weight: 700; }
+  .pergunta input { width: 100%; box-sizing: border-box; padding: 0.7rem 0.9rem; border: 1px solid #9aa5b1; border-radius: 0.6rem; font: inherit; }
+  .botao-whatsapp { display: block; text-align: center; background: #25d366; color: #fff !important; border-radius: 999px; padding: 0.9rem 1.2rem; text-decoration: none; font-weight: 700; }
+</style>
+
+<script>
+  const numeroWhatsApp = '5541988119944';
+  const marca = 'Desentupidora Central';
+  const escolhas = { entupiu: '', imovel: '', urgencia: '' };
+  const botao = document.getElementById('enviar-whatsapp');
+  const campoBairro = document.getElementById('bairro-cidade');
+  function montarMensagem() {
+    const partes = [`Olá! Vim do site da ${marca} (pedido guiado) e preciso de ajuda.`];
+    if (escolhas.entupiu) partes.push(`O que entupiu: ${escolhas.entupiu}.`);
+    if (escolhas.imovel) partes.push(`Tipo de imóvel: ${escolhas.imovel}.`);
+    const bairro = campoBairro.value.trim();
+    if (bairro) partes.push(`Bairro/cidade: ${bairro}.`);
+    if (escolhas.urgencia) partes.push(`Urgência: ${escolhas.urgencia}.`);
+    botao.href = `https://wa.me/${numeroWhatsApp}?text=${encodeURIComponent(partes.join(' '))}`;
+  }
+  document.querySelectorAll('[data-pergunta] button').forEach((botaoOpcao) => {
+    botaoOpcao.addEventListener('click', () => {
+      const grupo = botaoOpcao.closest('[data-pergunta]');
+      grupo.querySelectorAll('button').forEach((outro) => outro.classList.remove('sel'));
+      botaoOpcao.classList.add('sel');
+      escolhas[grupo.dataset.pergunta] = botaoOpcao.dataset.valor;
+      montarMensagem();
+    });
+  });
+  campoBairro.addEventListener('input', montarMensagem);
+  montarMensagem();
+</script>
