@@ -18,6 +18,9 @@ blocks:
     cta:
       label: Solicite orçamento
       href: /whatsapp
+    secondaryCta:
+      label: Monte seu pedido em 30 segundos
+      href: /pedido-guiado/
   - type: featureBanner
     heading: Atendimento 24 horas!
     image: ../../assets/uploads/servicos/encanador.jpg

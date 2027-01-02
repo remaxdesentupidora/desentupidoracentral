@@ -18,6 +18,10 @@ interface Props {
     label: string;
     href: string;
   };
+  secondaryCta?: {
+    label: string;
+    href: string;
+  };
   headingLevel?: 1 | 2;
   imagePriority?: boolean;
 }
@@ -33,6 +37,7 @@ const {
   overlayAlt,
   checklist = [],
   cta,
+  secondaryCta,
   headingLevel = 2,
   imagePriority = false,
 } = Astro.props;
@@ -97,10 +102,17 @@ function splitHighlights(text: string) {
                 />
               </svg>
               {cta.label}
-            </a>
-          )
-        }
-      </div>
+      </a>
+    )
+  }
+  {
+    secondaryCta && (
+      <a class="hero__cta hero__cta--secondary" href={secondaryCta.href} data-cta-origem="hero-secundario">
+        {secondaryCta.label}
+      </a>
+    )
+  }
+  </div>
       {
         image ? (
           <figure class="hero__media">
@@ -190,10 +202,17 @@ function splitHighlights(text: string) {
                 />
               </svg>
               {cta.label}
-            </a>
-          )
-        }
-      </div>
+      </a>
+    )
+  }
+  {
+    secondaryCta && (
+      <a class="hero__cta hero__cta--secondary" href={secondaryCta.href} data-cta-origem="hero-secundario">
+        {secondaryCta.label}
+      </a>
+    )
+  }
+  </div>
     </section>
   ) : (
     <section class:list={['hero', 'hero--simple', !image && 'hero--no-image']}>
@@ -220,10 +239,17 @@ function splitHighlights(text: string) {
           cta && (
             <a class="hero__cta" href={ctaHref} data-cta-origem="hero">
               {cta.label}
-            </a>
-          )
-        }
-      </div>
+      </a>
+    )
+  }
+  {
+    secondaryCta && (
+      <a class="hero__cta hero__cta--secondary" href={secondaryCta.href} data-cta-origem="hero-secundario">
+        {secondaryCta.label}
+      </a>
+    )
+  }
+  </div>
     </section>
   )
 }
