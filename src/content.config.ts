@@ -85,6 +85,12 @@ const heroBlock = (image: ImageFunction) =>
         href: z.string(),
       })
       .optional(),
+    secondaryCta: z
+      .object({
+        label: z.string(),
+        href: z.string(),
+      })
+      .optional(),
   });
 
 const pageBlocks = (image: ImageFunction) =>
